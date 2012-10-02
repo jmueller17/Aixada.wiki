@@ -15,3 +15,12 @@ Aixada is an Open Source platform that helps people to organize an alternative c
 * Integrated messaging system of incidents
 * User and cooperative member management. Keep track of addresses, telephones, and specific roles of members (participation in commissions, responsible for certain providers)
 * Product attributes include to types of tax, order and sell unit, responsible member among others 
+* jquery and jqueryui themeroller based interface
+* Languages: English, Catalan, Spanish
+
+## System requirements (tested with)
+* mySQL 5.1.41 or newer
+* PHP 5.3.2 or newer
+* Opera, Firefox > 3.5, Safari, Chromium, 
+
+
