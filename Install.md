@@ -18,3 +18,11 @@ Here are some install instructions.
 
 ## Automatic install (web based)
 ...
+
+
+## Known issues
+* MySQL stack trace error: MySQL needs a bigger stack trace than the default value contained in many installs due to the stored procedures. Solution: augment the stack trace in the MySQL configuration file "my.cnf".   Open "my.cnf", and set:   
+`thread_stack=256K`  
+Restart your MySQL client and that's it. 
+
+
