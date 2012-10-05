@@ -17,7 +17,7 @@ Here are some install instructions.
 
 
 ## Automatic install (web based)
-...
+Using the install.php file is forthcoming...
 
 
 ## Known issues
