@@ -16,13 +16,35 @@ Here are some install instructions.
 **IMPORTANT NOTE**: This manual install creates a default user (admin) with the default password (admin). After running the sql scripts and editing the config.php file it's a good idea to change the admin password  when you first sign in. You can update your password under My Account > Change Password. 
 
 
+
+## Manual install (remote host, phpMyAdmin based)
+If you don't have access to a terminal window a second option consists of installing manually via a web-based interface to the database such as phpMyAdmin. This is a bit more laborous but still works. 
+
+* Download all files to your computer. Edit local_config/config.php file and update the db_name, db_user, db_password fields with your current settings. Now upload all files to your remote host with FTP.
+* Open your phpMyAdmin interface, choose the database where you want to install Aixada and start to import the following files: 
+1. `sql/aixada.sql`
+2. `sql/setup/aixada_insert_defaults.sql`
+3. `sql/setup/aixada_insert_default_user.sql`
+4. all files contained in `sql/queries/*.sql`
+
+Since we use some symbolic links that most likely have been lost during the FTP uploading, during this last step you need to rename the following files:
+
+1. `js/jquery/jquery-1.7.1.min.js -> js/jquery/jquery.js`
+2. `js/jqueryui/jquery-ui-1.8.20.custom.min.js -> js/jqueryui/jqueryui.js`
+3. `css/ui-themes/redmond/jquery-ui-1.8.20.custom.css -> css/ui-themes/redmond/jqueryui.css`
+4. `css/ui-themes/start/jquery-ui-1.8.20.custom.css -> css/ui-themes/start/jqueryui.css`
+5. `css/ui-themes/ui-lightness/jquery-ui-1.8.20.custom.css -> css/ui-themes/ui-lightness/jqueryui.css`
+6. `css/ui-themes/smoothness/jquery-ui-1.8.20.custom.css -> css/ui-themes/smoothness/jqueryui.css`
+
+Now you should be able to logon with the default user "admin" and default password "admin". Be sure to change your password straight away: My Account > Change Password.
+
+
+
 ## Automatic install (web based)
-Using the install.php file is forthcoming...
+Forthcoming: Using the install.php file ...
 
 
 ## Known issues
 * MySQL stack trace error: MySQL needs a bigger stack trace than the default value contained in many installs due to the stored procedures. Solution: augment the stack trace in the MySQL configuration file "my.cnf".   Open "my.cnf", and set:   
 `thread_stack=256K`  
 Restart your MySQL client and that's it. 
-
-
