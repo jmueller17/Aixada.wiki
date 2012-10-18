@@ -27,7 +27,7 @@ If you don't have access to a terminal window a second option consists of instal
 3. `sql/setup/aixada_insert_default_user.sql`
 4. all files contained in `sql/queries/*.sql`
 
-Since we use some symbolic links that most likely have been lost during the FTP uploading, during this last step you need to rename the following files:
+If your host does not support SFTP you need to rename the following files since the symbolic links that point to them have been lost (to check if the symbolic links got uploaded simply point your browser to the directory where you installed Aixada and see if the page is formatted or not). If pages look strange, rename the following files:
 
 1. `js/jquery/jquery-1.7.1.min.js -> js/jquery/jquery.js`
 2. `js/jqueryui/jquery-ui-1.8.20.custom.min.js -> js/jqueryui/jqueryui.js`
