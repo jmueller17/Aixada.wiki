@@ -1,12 +1,13 @@
 # Propuestas de programa para la jornada de auto-formación
 
-**Cuando:** 8/9 de Diciembre 2012
+**Cuándo:** 8/9 de diciembre 2012 ([Doodle](http://www.doodle.com/krhkhpcc5qpqa7t4))
+**Dónde:** XING Spain ([Consell de Cent 334, Barcelona](http://goo.gl/maps/jKAng))
 
-**Donde:** Xing [Consell de cent 334, Barcelona](http://goo.gl/maps/jKAng)
+## Workshops (propuestos)
 
-## Workshop/intro to Ruby on Rails
-
-[¿Qué es Ruby on Rails?](http://guides.rubyonrails.org/getting_started.html#what-is-rails)
+* Intro a [GIT](http://es.wikipedia.org/wiki/Git) y cómo colaborar en proyectos Open Source con [Github](http://en.wikipedia.org/wiki/GitHub).
+* Intro a [Ruby on Rails](http://guides.rubyonrails.org/getting_started.html#what-is-rails)
+* Intro a HTML/CSS y Responsive Design.
 
 ## Planning/roadmap para el futuro aplicativo
 
@@ -14,6 +15,17 @@
 * Resumen de las características actuales de los aplicativos
 * Resumen de las características futuras
 * Debate plataformas de alojamiento (hosting clásico vs Platform as a service [PaaS](http://en.wikipedia.org/wiki/Platform_as_a_service))
+* Debate sobre la propiedad intelectual/copyright del código y de los datos.
 
 ## Aplicativos en prueba
 Espacio donde poner enlaces a los aplicativos existentes para que podamos probarlos.
+
+## Localización
+
+* El workshop se hará en las oficinas de XING (Consell de Cent 334) con el beneplácito de la directora de XING Spain. XING está comprometido con el software libre y es uno de los principales patrocinadores de Ruby on Rails, asi como el host de las jornadas de [Barcelona on Rails](http://barcelonaonrails.com/events), [Barcelona JS](http://www.meetup.com/Barcelona-JS/) y [Barcelona Coding Bootcamp](http://www.meetup.com/bcn-coding-bootcamp/).
+* Hay proyectores, sofás y salas de reunión. 
+* También hay fuente de agua, diferentes tes e infusiones, nevera y Nespresso, para tomarse algo o por si queremos traer cervezas o refrescos.
+
+## Otras cosas
+
+* Si apetece continuar el workshop/quedada con comida o cena, cerca de la oficina hay el restaurante [El Racó Ecològic](http://www.elracoecologic.es/), que nos puede reservar una mesa y hacer un precio cerrado de 14€ por persona (sólo abre sábado y hay que avisar con antelación). 
