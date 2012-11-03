@@ -23,5 +23,11 @@ Aixada is an Open Source platform that helps people to organize an alternative c
 * PHP 5.3.2 or newer
 * Opera, Firefox > 3.5, Safari, Chromium, 
 
+## Installation
+
 Here are some [install instructions](https://github.com/jmueller17/Aixada/wiki/Install). 
+
+## How to
+
+Here are some [video tutorials](http://toytic.com/aixada/docs/index_videos.html).
 
