@@ -1,6 +1,7 @@
 # Propuestas de programa para la jornada de auto-formación
 
 **Cuándo:** 8/9 de diciembre 2012 ([Doodle](http://www.doodle.com/krhkhpcc5qpqa7t4))
+
 **Dónde:** XING Spain ([Consell de Cent 334, Barcelona](http://goo.gl/maps/jKAng))
 
 ## Workshops (propuestos)
