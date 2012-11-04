@@ -7,7 +7,7 @@
 ## Workshops (propuestos)
 
 * Intro a [GIT](http://es.wikipedia.org/wiki/Git) y cómo colaborar en proyectos Open Source con [Github](http://en.wikipedia.org/wiki/GitHub).
-* Intro a [Ruby on Rails](http://guides.rubyonrails.org/getting_started.html#what-is-rails)
+* Intro a [Ruby on Rails](http://es.wikipedia.org/wiki/Ruby_on_Rails)
 * Intro a HTML/CSS y Responsive Design.
 
 ## Planning/roadmap para el futuro aplicativo
