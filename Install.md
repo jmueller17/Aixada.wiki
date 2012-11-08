@@ -25,7 +25,7 @@ If you don't have access to a terminal window a second option consists of instal
 1. `sql/aixada.sql`
 2. `sql/setup/aixada_insert_defaults.sql`
 3. `sql/setup/aixada_insert_default_user.sql`
-4. all files contained in `sql/queries/*.sql`
+4. `sql/setup/aixada_queries_all.sql`
 
 If your host does not support SFTP you need to rename the following files since the symbolic links that point to them have been lost (to check if the symbolic links got uploaded simply point your browser to the directory where you installed Aixada and see if the page is formatted or not). If pages look strange, rename the following files:
 
