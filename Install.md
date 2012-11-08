@@ -20,7 +20,7 @@ Here are some install instructions.
 ## Manual install (remote host, phpMyAdmin based)
 If you don't have access to a terminal window a second option consists of installing manually via a web-based interface to the database such as phpMyAdmin. This is a bit more laborous but still works. 
 
-* Download all files to your computer. Edit local_config/config.php file and update the db_name, db_user, db_password fields with your current settings. Now upload all files to your remote host with FTP.
+* Download all files to your computer. Edit local_config/config.php file and update the db_name, db_user, db_password fields with your current settings. Now upload all files to your remote host with sFTP (if you use plain FTP the symbolic links will get lost. See below).
 * Open your phpMyAdmin interface, choose the database where you want to install Aixada and start to import the following files: 
 1. `sql/aixada.sql`
 2. `sql/setup/aixada_insert_defaults.sql`
