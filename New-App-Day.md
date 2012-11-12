@@ -1,6 +1,6 @@
 # Propuestas de programa para la jornada de auto-formación
 
-**Cuándo:** 8/9 de diciembre 2012 ([Doodle](http://www.doodle.com/krhkhpcc5qpqa7t4))
+**Cuándo:** 8 de diciembre 2012 ([Doodle](http://www.doodle.com/krhkhpcc5qpqa7t4))
 
 **Dónde:** XING Spain ([Consell de Cent 334, Barcelona](http://goo.gl/maps/jKAng))
 
@@ -29,4 +29,6 @@ Espacio donde poner enlaces a los aplicativos existentes para que podamos probar
 
 ## Otras cosas
 
-* Si apetece continuar el workshop/quedada con comida o cena, cerca de la oficina hay el restaurante [El Racó Ecològic](http://www.elracoecologic.es/), que nos puede reservar una mesa y hacer un precio cerrado de 14€ por persona (sólo abre sábado y hay que avisar con antelación). 
+* Si apetece continuar el workshop/quedada con comida o cena, cerca de la oficina hay el restaurante [El Racó Ecològic](http://www.elracoecologic.es/), que nos puede reservar una mesa y hacer un precio cerrado de 14€ por persona (sólo abre sábado y hay que avisar con antelación).
+
+Podemos apuntarnos a la comida o cena en este [Doodle](http://www.doodle.com/u64v788qiphcrem9)
