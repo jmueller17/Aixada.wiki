@@ -15,6 +15,8 @@
 * Experiencias (necesidades y/o soluciones TIC) de cooperativas existientes. Pequeñas (10 min) presentaciones de cada coope. 
 * Sintesis de necesidades, problemas más comunes y posibles soluciones -> roadmap y próximos pasos
 
+## Coopes Asistentes
+* Aixada (mañana y tarde)
 
 ## Workshops (propuestos)
 
@@ -35,8 +37,7 @@ Espacio donde poner enlaces a los aplicativos existentes para que podamos probar
 
 [Instalación de pruebas de la plataforma Aixada](http://www.toytic.com/aixada) Usuario: text-es o test-cat, pwd: aixada2012
 
-## Coopes Asistentes
-* Aixada 
+
 
 ## Listado de necesidades existientes 
 Para facilitar la discusión y el roadmap, podríamos empezar ya hacer un listado de las necesidades actuales: 
