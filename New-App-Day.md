@@ -4,6 +4,18 @@
 
 **Dónde:** XING Spain ([Consell de Cent 334, Barcelona](http://goo.gl/maps/jKAng))
 
+## Programa Dia X
+
+10:00 - 13:00 Workshop Ruby on Rails
+* Introducción a Ruby on Rails a cargo de Naoise
+
+13:30 - 14:30 Lunch
+
+15:00 - 17:00 Roadmap 
+* Experiencias (necesidades y/o soluciones TIC) de cooperativas existientes. Pequeñas (10 min) presentaciones de cada coope. 
+* Sintesis de necesidades, problemas más comunes y posibles soluciones -> roadmap y próximos pasos
+
+
 ## Workshops (propuestos)
 
 * Intro a [GIT](http://es.wikipedia.org/wiki/Git) y cómo colaborar en proyectos Open Source con [Github](http://en.wikipedia.org/wiki/GitHub).
@@ -20,6 +32,18 @@
 
 ## Aplicativos en prueba
 Espacio donde poner enlaces a los aplicativos existentes para que podamos probarlos.
+
+[Instalación de pruebas de la plataforma Aixada](http://www.toytic.com/aixada) Usuario: text-es o test-cat, pwd: aixada2012
+
+## Coopes Asistentes
+* Aixada 
+
+## Listado de necesidades existientes 
+Para facilitar la discusión y el roadmap, podríamos empezar ya hacer un listado de las necesidades actuales: 
+
+* nuevo backend para la plataforma Aixada. 
+
+
 
 ## Localización
 
