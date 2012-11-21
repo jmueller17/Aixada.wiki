@@ -30,7 +30,7 @@
 * Resumen de las características actuales de los aplicativos
 * Resumen de las características futuras
 * Debate plataformas de alojamiento (hosting clásico vs Platform as a service [PaaS](http://en.wikipedia.org/wiki/Platform_as_a_service))
-* Debate sobre la propiedad intelectual/copyright del código y de los datos.
+* Debate sobre tipo de licencia open source, y propiedad y derecho de acceso a los datos.
 
 ## Aplicativos en prueba
 Espacio donde poner enlaces a los aplicativos existentes para que podamos probarlos.
