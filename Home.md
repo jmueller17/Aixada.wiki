@@ -29,5 +29,4 @@ Here are some [installation instructions](https://github.com/jmueller17/Aixada/w
 
 ## How to
 
-Here are some [video tutorials](http://toytic.com/aixada/docs/index_videos.html) (in Catalan).
-
+Here are some [video tutorials](http://vimeo.com/aixada) (in Catalan).
