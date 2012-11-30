@@ -35,9 +35,9 @@
 ## Aplicativos en prueba
 Espacio donde poner enlaces a los aplicativos existentes para que podamos probarlos.
 
-[Instalación de pruebas de la plataforma Aixada](http://www.toytic.com/aixada) Usuario: text-es o test-cat, pwd: aixada2012
-[Coopide](https://coopide.cancamusa.net)
-[Foodnetwork](http://foodnetworksoftware.org/) 
+* [Instalación de pruebas de la plataforma Aixada](http://www.toytic.com/aixada) Usuario: text-es o test-cat, pwd: aixada2012
+* [Coopide](https://coopide.cancamusa.net)
+* [Foodnetwork](http://foodnetworksoftware.org/) 
 
 
 
