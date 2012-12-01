@@ -3,7 +3,8 @@
 Bob Haugen (ask naoise for mail)
 
 username is naoise
-password is dgeWCzB
+
+password is (ask naoise=
 
 Managing a food network is somewhat complicated, and so is the software. We hope it is necessary complexity (required to do the job) and not unnecessary, but are always grateful for suggestions for improvement.
 
