@@ -37,6 +37,10 @@ Espacio donde poner enlaces a los aplicativos existentes para que podamos probar
 * [Instalación de pruebas de la plataforma Aixada](http://www.toytic.com/aixada) Usuario: text-es o test-cat, pwd: aixada2012
 * [Coopide](https://github.com/jmueller17/Aixada/wiki/Coopide)
 * [Foodnetwork](https://github.com/jmueller17/Aixada/wiki/Foodnetwork) 
+* [Grupo a grupo](http://grupoagrupo.net/)
+* [Wholeshare EEUU] (http://www.wholeshare.com/)
+* [Relayfoods] (http://www.relayfoods.com/)
+* [Farmersweb] (https://www.farmersweb.com/)
 
 
 
