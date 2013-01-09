@@ -41,14 +41,14 @@ Espacio donde poner enlaces a los aplicativos existentes para que podamos probar
 * [Wholeshare EEUU] (http://www.wholeshare.com/)
 * [Relayfoods] (http://www.relayfoods.com/)
 * [Farmersweb] (https://www.farmersweb.com/)
-
+* [Aplicoop] (http://sourceforge.net/projects/aplicoop/)
 
 
 ## Listado de necesidades existientes 
 Para facilitar la discusión y el roadmap, podríamos empezar ya hacer un listado de las necesidades actuales: 
 
 * nuevo backend para la plataforma Aixada. 
-
+* necesitamos una lista de correos específica del nuevo proyecto?
 
 
 ## Localización
