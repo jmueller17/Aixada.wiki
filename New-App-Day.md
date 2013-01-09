@@ -11,7 +11,9 @@
 
 13:30 - 14:30 Lunch
 
-Si no hay cambios, se hará en [El Racó Ecològic](https://plus.google.com/112475022802311626760/about?hl=es), a 5 minutos de la oficina. El menú vale 17 € (rebajado de 19,50 €), ver [aqui el menú](https://github.com/jmueller17/Aixada/wiki/Menu-Eco).
+Si no hay cambios, se hará en [El Racó Ecològic](https://plus.google.com/112475022802311626760/about?hl=es), a 5 minutos de la oficina. El menú vale 17 € (rebajado de 19,50 €), incluye bebidas (vino, resfrescos, zumos etc.) y cafes o infusiones. 
+
+Ver [aqui el menú](https://github.com/jmueller17/Aixada/wiki/Menu-Eco).
 
 15:00 - 17:00 Roadmap 
 * Experiencias (necesidades y/o soluciones TIC) de cooperativas existientes. Pequeñas (10 min) presentaciones de cada coope. 
@@ -60,7 +62,3 @@ Para facilitar la discusión y el roadmap, podríamos empezar ya hacer un listad
 * También hay fuente de agua, diferentes tes e infusiones, Nespresso y nevera, para tomarse algo o por si queremos traer cervezas o refrescos.
 
 ## Otras cosas
-
-* Si apetece continuar el workshop/quedada con comida o cena, cerca de la oficina hay el restaurante [El Racó Ecològic](http://www.elracoecologic.es/), que nos puede reservar una mesa y hacer un precio cerrado de 14€ por persona (sólo abre sábado y hay que avisar con antelación).
-
-Podemos apuntarnos a la comida o cena en este [Doodle](http://www.doodle.com/u64v788qiphcrem9)
