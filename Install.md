@@ -11,7 +11,14 @@ Here are some install instructions.
 * Source the manual install file:  
 `>source aixada_manual_install.sql;`
 
-* Next, open local_config/config.php and update the db_name, db_user, db_password fields with your current settings. Done!
+* Next, open local_config/config.php and update the db_name, db_user, db_password fields with your current settings. 
+
+* Make sure the following folders have write access:   
+ `local_config/dbBkups/`   
+ `local_config/reports/`  
+ `local_config/orders/`   
+
+Done!
 
 **IMPORTANT NOTE**: This manual install creates a default user (admin) with the default password (admin). After running the sql scripts and editing the config.php file it's a good idea to change the admin password  when you first sign in. You can update your password under My Account > Change Password. 
 
@@ -22,10 +29,16 @@ If you don't have access to a terminal window a second option consists of instal
 
 * Download all files to your computer. Edit local_config/config.php file and update the db_name, db_user, db_password fields with your current settings. Now upload all files to your remote host with sFTP (if you use plain FTP the symbolic links will get lost. See below).
 * Open your phpMyAdmin interface, choose the database where you want to install Aixada and start to import the following files: 
-1. `sql/aixada.sql`
-2. `sql/setup/aixada_insert_defaults.sql`
-3. `sql/setup/aixada_insert_default_user.sql`
-4. `sql/setup/aixada_queries_all.sql`
+`sql/aixada.sql`    
+`sql/setup/aixada_insert_defaults.sql`    
+`sql/setup/aixada_insert_default_user.sql`   
+`sql/setup/aixada_queries_all.sql`   
+
+* Make sure the following folders have write access (with FileZilla for example right-click on the corresponding folder and select File Permissions.. from the context menu):   
+ `local_config/dbBkups/`   
+ `local_config/reports/`  
+ `local_config/orders/` 
+
 
 If your host does not support SFTP you need to rename the following files since the symbolic links that point to them have been lost (to check if the symbolic links got uploaded simply point your browser to the directory where you installed Aixada and see if the page is formatted or not). If pages look strange, rename the following files:
 
