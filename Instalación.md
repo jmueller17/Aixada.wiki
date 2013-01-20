@@ -7,17 +7,17 @@ Instrucciones de instalación en español
 * Abre una ventana de Terminal y ve al directorio Aixada/sql
 * Accede a tu cliente de mySQL
 * Crea una base de datos con estos parámetros:
-    >create database myaixada;
-    >use myaixada;
+`>create database myaixada;`  
+`>use myaixada;`  
 
 * Ejecuta el comando _source_ en el archivo de instalación manual:
-    >source aixada_manual_install.sql;
+`>source aixada_manual_install.sql;`
 
 * A continuación, abre el archivo local_config/config.php y actualiza los campos db_name, db_user, db_password con los parámetros de la base de datos que vas a usar.
 * Comprueba que los siguientes directorios tengan permiso de escritura:
-    local_config/dbBkups/
-    local_config/reports/
-    local_config/orders/
+ `local_config/dbBkups/`   
+ `local_config/reports/`  
+ `local_config/orders/`  
 
 ¡Ya está!
 
@@ -33,25 +33,25 @@ Si no tienes acceso a la ventana de Terminal, otra opción es realizar la instal
 
 * Accede a phpMyAdmin, selecciona la base de datos donde quieres instalar Aixada e importa los siguientes achivos:
 
-sql/aixada.sql
-sql/setup/aixada_insert_defaults.sql
-sql/setup/aixada_insert_default_user.sql
-sql/setup/aixada_queries_all.sql
+`sql/aixada.sql`    
+`sql/setup/aixada_insert_defaults.sql`    
+`sql/setup/aixada_insert_default_user.sql`   
+`sql/setup/aixada_queries_all.sql`   
 
 * Comprueba que los siguientes directorios tengan permiso de escritura. En el cliente de FTP FileZilla, haz clic derecho sobre el directorio y selecciona la opción Permisos de archivo:
 
-local_config/dbBkups
-local_config/reports
-local_config/orders
+ `local_config/dbBkups/`   
+ `local_config/reports/`  
+ `local_config/orders/` 
 
 Si tu servidor no es compatible con sFTP tienes que renombrar algunos archivos ya que los enlaces simbólicos se pierden al cargarlos por FTP normal. En caso de duda, abre el navegador de Internet y ve al directorio de instalación de Aixada. Si la página no se muestra correctamente con un cuadro de inicio de sesión, renombra los siguientes archivos:
 
-    js/jquery/jquery-1.7.1.min.js -> js/jquery/jquery.js
-    js/jqueryui/jquery-ui-1.8.20.custom.min.js -> js/jqueryui/jqueryui.js
-    css/ui-themes/redmond/jquery-ui-1.8.20.custom.css -> css/ui-themes/redmond/jqueryui.css
-    css/ui-themes/start/jquery-ui-1.8.20.custom.css -> css/ui-themes/start/jqueryui.css
-    css/ui-themes/ui-lightness/jquery-ui-1.8.20.custom.css -> css/ui-themes/ui-lightness/jqueryui.css
-    css/ui-themes/smoothness/jquery-ui-1.8.20.custom.css -> css/ui-themes/smoothness/jqueryui.css
+1. `js/jquery/jquery-1.7.1.min.js -> js/jquery/jquery.js`
+2. `js/jqueryui/jquery-ui-1.8.20.custom.min.js -> js/jqueryui/jqueryui.js`
+3. `css/ui-themes/redmond/jquery-ui-1.8.20.custom.css -> css/ui-themes/redmond/jqueryui.css`
+4. `css/ui-themes/start/jquery-ui-1.8.20.custom.css -> css/ui-themes/start/jqueryui.css`
+5. `css/ui-themes/ui-lightness/jquery-ui-1.8.20.custom.css -> css/ui-themes/ui-lightness/jqueryui.css`
+6. `css/ui-themes/smoothness/jquery-ui-1.8.20.custom.css -> css/ui-themes/smoothness/jqueryui.css`
 
 A partir de este momento podrás acceder a la aplicación con el usuario "admin" y la contraseña "admin" (ambos sin comillas). **Recuerda:** lo primero que debes hacer es cambiar la contraseña de este usuario. Esta opción se encuentra en el menú Mi cuenta -> Cambia la contraseña.
 
@@ -66,7 +66,7 @@ MySQL stack trace error: MySQL needs a bigger stack trace than the default value
 
 Solución: incrementa la memoria asignada a _stack trace_ en el archivo de configuración de mySQL "my.cnf". Abre "my.cnf" y cambia lo siguiente:
 
-`thread_stack=256K`
+`thread_stack=256K`  
 
 Reinicia el cliente mySQL y listo.
 
