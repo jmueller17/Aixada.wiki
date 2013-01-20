@@ -8,15 +8,16 @@ Instrucciones de instalación en español
 * Accede a tu cliente de mySQL
 * Crea una base de datos con estos parámetros:
 
-`>create database myaixada;`  
-`>use myaixada;`  
+  `>create database myaixada;`  
+  `>use myaixada;`  
 
 * Ejecuta el comando _source_ en el archivo de instalación manual:
 
-`>source aixada_manual_install.sql;`
+  `>source aixada_manual_install.sql;`
 
 * A continuación, abre el archivo local_config/config.php y actualiza los campos db_name, db_user, db_password con los parámetros de la base de datos que vas a usar.
 * Comprueba que los siguientes directorios tengan permiso de escritura:
+
  `local_config/dbBkups/`   
  `local_config/reports/`  
  `local_config/orders/`  
@@ -35,16 +36,16 @@ Si no tienes acceso a la ventana de Terminal, otra opción es realizar la instal
 
 * Accede a phpMyAdmin, selecciona la base de datos donde quieres instalar Aixada e importa los siguientes achivos:
 
-`sql/aixada.sql`    
-`sql/setup/aixada_insert_defaults.sql`    
-`sql/setup/aixada_insert_default_user.sql`   
-`sql/setup/aixada_queries_all.sql`   
+   `sql/aixada.sql`    
+   `sql/setup/aixada_insert_defaults.sql`    
+   `sql/setup/aixada_insert_default_user.sql`   
+   `sql/setup/aixada_queries_all.sql`   
 
 * Comprueba que los siguientes directorios tengan permiso de escritura. En el cliente de FTP FileZilla, haz clic derecho sobre el directorio y selecciona la opción Permisos de archivo:
 
- `local_config/dbBkups/`   
- `local_config/reports/`  
- `local_config/orders/` 
+   `local_config/dbBkups/`   
+   `local_config/reports/`  
+   `local_config/orders/` 
 
 Si tu servidor no es compatible con sFTP tienes que renombrar algunos archivos ya que los enlaces simbólicos se pierden al cargarlos por FTP normal. En caso de duda, abre el navegador de Internet y ve al directorio de instalación de Aixada. Si la página no se muestra correctamente con un cuadro de inicio de sesión, renombra los siguientes archivos:
 
