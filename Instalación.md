@@ -7,10 +7,12 @@ Instrucciones de instalación en español
 * Abre una ventana de Terminal y ve al directorio Aixada/sql
 * Accede a tu cliente de mySQL
 * Crea una base de datos con estos parámetros:
+
 `>create database myaixada;`  
 `>use myaixada;`  
 
 * Ejecuta el comando _source_ en el archivo de instalación manual:
+
 `>source aixada_manual_install.sql;`
 
 * A continuación, abre el archivo local_config/config.php y actualiza los campos db_name, db_user, db_password con los parámetros de la base de datos que vas a usar.
