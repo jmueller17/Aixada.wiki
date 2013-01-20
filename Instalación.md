@@ -39,9 +39,10 @@ sql/setup/aixada_insert_default_user.sql
 sql/setup/aixada_queries_all.sql
 
 * Comprueba que los siguientes directorios tengan permiso de escritura. En el cliente de FTP FileZilla, haz clic derecho sobre el directorio y selecciona la opción Permisos de archivo:
-    local_config/dbBkups/
-    local_config/reports/
-    local_config/orders/
+
+local_config/dbBkups
+local_config/reports
+local_config/orders
 
 Si tu servidor no es compatible con sFTP tienes que renombrar algunos archivos ya que los enlaces simbólicos se pierden al cargarlos por FTP normal. En caso de duda, abre el navegador de Internet y ve al directorio de instalación de Aixada. Si la página no se muestra correctamente con un cuadro de inicio de sesión, renombra los siguientes archivos:
 
@@ -54,7 +55,7 @@ Si tu servidor no es compatible con sFTP tienes que renombrar algunos archivos y
 
 A partir de este momento podrás acceder a la aplicación con el usuario "admin" y la contraseña "admin" (ambos sin comillas). **Recuerda:** lo primero que debes hacer es cambiar la contraseña de este usuario. Esta opción se encuentra en el menú Mi cuenta -> Cambia la contraseña.
 
-# Automatic install (web based)
+# Instalación automática (vía web)
 
 En desarrollo. Se usará el archivo install.php.
 
@@ -64,6 +65,8 @@ Mensaje de error:
 MySQL stack trace error: MySQL needs a bigger stack trace than the default value contained in many installs due to the stored procedures. 
 
 Solución: incrementa la memoria asignada a _stack trace_ en el archivo de configuración de mySQL "my.cnf". Abre "my.cnf" y cambia lo siguiente:
-    thread_stack=256K
+
+`thread_stack=256K`
+
 Reinicia el cliente mySQL y listo.
 
