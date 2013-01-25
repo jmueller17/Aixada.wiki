@@ -11,7 +11,7 @@ Here are some install instructions.
 * Source the manual install file:  
 `>source aixada_manual_install.sql;`
 
-* Next, open local_config/config.php and update the db_name, db_user, db_password fields with your current settings. 
+* Next, make a copy of local_config/config.sample.php and rename it to config.php Open your local copy and  update the db_name, db_user, db_password fields with your current settings. 
 
 * Make sure the following folders have write access:   
  `local_config/dbBkups/`   
