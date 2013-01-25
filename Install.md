@@ -1,4 +1,4 @@
-Here are some install instructions. 
+Here are some install instructions. ([Spanish](https://github.com/jmueller17/Aixada/wiki/Instalaci%C3%B3n))
 
 ## Manual install (terminal)
  
