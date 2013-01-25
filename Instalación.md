@@ -15,7 +15,7 @@ Instrucciones de instalación en español
 
   `>source aixada_manual_install.sql;`
 
-* A continuación, abre el archivo local_config/config.php y actualiza los campos db_name, db_user, db_password con los parámetros de la base de datos que vas a usar.
+* A continuación, haz una copia de local_config/config.sample.php; cambia el nombre a config.php. Abre ese mismo archivo local_config/config.php y actualiza los campos db_name, db_user, db_password con los parámetros de la base de datos que vas a usar.
 * Comprueba que los siguientes directorios tengan permiso de escritura:
 
  `local_config/dbBkups/`   
