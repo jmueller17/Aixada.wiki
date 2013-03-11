@@ -17,6 +17,8 @@ Here are some install instructions. ([Spanish](https://github.com/jmueller17/Aix
  `local_config/dbBkups/`   
  `local_config/reports/`  
  `local_config/orders/`   
+ `local_config/export/`   
+ `local_config/upload/`  
 
 Done!
 
