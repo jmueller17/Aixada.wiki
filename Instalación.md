@@ -21,6 +21,8 @@ Instrucciones de instalación en español
  `local_config/dbBkups/`   
  `local_config/reports/`  
  `local_config/orders/`  
+ `local_config/export/`  
+ `local_config/upload/`  
 
 ¡Ya está!
 
