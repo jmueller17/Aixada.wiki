@@ -2,7 +2,7 @@ Here are some installation instructions. ([Spanish](https://github.com/jmueller1
 
 ## Manual install (terminal)
 
-You have:
+Make sure you have:
 * access to a shared hosting running GNU/Linux
 * access to the server through ssh
 * a mysql database:<br />
