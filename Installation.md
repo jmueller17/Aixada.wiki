@@ -4,7 +4,7 @@ Here are some installation instructions. ([Spanish](https://github.com/jmueller1
 
 1. You have access to a shared hosting running GNU/Linux
 2. You have access to the server through ssh
-3. You have a mysql database:
+3. You have a mysql database:<br />
 	db name:	aixada_db<br />
 	db user: 	aixada_db_user
 	password:       aixada_db_password
