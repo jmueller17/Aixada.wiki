@@ -1,18 +1,41 @@
-Here are some install instructions. ([Spanish](https://github.com/jmueller17/Aixada/wiki/Instalaci%C3%B3n))
+Here are some installation instructions. ([Spanish](https://github.com/jmueller17/Aixada/wiki/Instalaci%C3%B3n))
 
 ## Manual install (terminal)
+
+1. You have access to a shared hosting running GNU/Linux
+2. You have access to the server through ssh
+3. You have a mysql database:
+	db name:	aixada_db
+	db user: 	aixada_db_user
+	password:       aixada_db_password
+4. Connect through ssh to the server and go to the web folder:
+	cd /var/www/elrial
+5. Download the (zipped) aixada master branch from github:
+	wget https://github.com/jmueller17/Aixada/archive/master.zip
+6. Unzip the zip file:
+	`unzip master.zip`
+7. Now you have a new directory called Aixada-master/ which you may rename for example in
+"aixada":
+	`mv Aixada-master aixada`
+8. Go into the directory and into its subdirectory /sql
+9. Open up the mysql command line:
+	`mysql -u aixada_db_user -p`
+mysql will ask for the password and then we tell it which database to use:
+	`>use aixada_db;`
+and load the installation database:
+	`>source aixada_manual_install.sql;`
+	`>exit`
+And mysql exits saying "Bye".
+10.  Go to local_config and rename the sample config file into config.php:
+	`cp config.php.sample config.php`
+11. edit the config.php file with the database details and other config settings with your favourite editor (nano, vi, gedit, ..)
+12. assure write access for these folders (depending on your server's configuration chmod 755 might be ok, or chmod 775):
+	`local_config/dbBkups/
+	local_config/reports/
+	local_config/orders/
+	local_config/export/
+	local_config/upload/`
  
-* Open a shell and switch to the Aixada/sql directory
-* Logon to your msql client. 
-* If you don't have a valid database, create one:  
-`>create database myaixada;`  
-`>use myaixada;`  
-
-* Source the manual install file:  
-`>source aixada_manual_install.sql;`
-
-* Next, make a copy of local_config/config.sample.php and rename it to config.php Open your local copy and  update the db_name, db_user, db_password fields with your current settings. 
-
 * Make sure the following folders have write access:   
  `local_config/dbBkups/`   
  `local_config/reports/`  
