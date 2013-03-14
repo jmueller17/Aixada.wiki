@@ -30,13 +30,6 @@ And mysql exits saying "Bye".
 	`cp config.php.sample config.php`
 11. edit the config.php file with the database details and other config settings with your favourite editor (nano, vi, gedit, ..)
 12. assure write access for these folders (depending on your server's configuration chmod 755 might be ok, or chmod 775):
-	`local_config/dbBkups/
-	local_config/reports/
-	local_config/orders/
-	local_config/export/
-	local_config/upload/`
- 
-* Make sure the following folders have write access:   
  `local_config/dbBkups/`   
  `local_config/reports/`  
  `local_config/orders/`   
