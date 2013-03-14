@@ -8,28 +8,28 @@ Here are some installation instructions. ([Spanish](https://github.com/jmueller1
 	db name:	aixada_db<br />
 	db user: 	aixada_db_user<br />
 	password:       aixada_db_password<br />
-4. Connect through ssh to the server and go to the web folder:
+4. Connect through ssh to the server and go to the web folder:<br />
 	cd /var/www/elrial
-5. Download the (zipped) aixada master branch from github:
+5. Download the (zipped) aixada master branch from github:<br />
 	wget https://github.com/jmueller17/Aixada/archive/master.zip
-6. Unzip the zip file:
+6. Unzip the zip file:<br />
 	`unzip master.zip`
 7. Now you have a new directory called Aixada-master/ which you may rename for example in
-"aixada":
+"aixada":<br />
 	`mv Aixada-master aixada`
 8. Go into the directory and into its subdirectory /sql
-9. Open up the mysql command line:
+9. Open up the mysql command line:<br />
 	`mysql -u aixada_db_user -p`
-mysql will ask for the password and then we tell it which database to use:
-	`>use aixada_db;`
-and load the installation database:
-	`>source aixada_manual_install.sql;`
-	`>exit`
-And mysql exits saying "Bye".
-10.  Go to local_config and rename the sample config file into config.php:
+mysql will ask for the password and then we tell it which database to use:<br />
+	`>use aixada_db;`<br />
+and load the installation database:<br />
+	`>source aixada_manual_install.sql;`<br />
+	`>exit`<br />
+And mysql exits saying "Bye".<br />
+10.  Go to local_config and rename the sample config file into config.php:<br />
 	`cp config.php.sample config.php`
 11. edit the config.php file with the database details and other config settings with your favourite editor (nano, vi, gedit, ..)
-12. assure write access for these folders (depending on your server's configuration chmod 755 might be ok, or chmod 775):
+12. assure write access for these folders (depending on your server's configuration chmod 755 might be ok, or chmod 775):<br />
  `local_config/dbBkups/`   
  `local_config/reports/`  
  `local_config/orders/`   
