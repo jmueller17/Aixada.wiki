@@ -9,6 +9,7 @@ Make sure you have:
 	db name:	aixada_db<br />
 	db user: 	aixada_db_user<br />
 	password:       aixada_db_password<br />
+
 1. Connect through ssh to the server and go to the web folder:<br />
 	`cd /var/www/elrial`
 2. Download the (zipped) aixada master branch from github:<br />
