@@ -3,9 +3,9 @@ Here are some installation instructions. ([Spanish](https://github.com/jmueller1
 ## Manual install (terminal)
 
 You have:
-*. access to a shared hosting running GNU/Linux
-*. access to the server through ssh
-*. a mysql database:<br />
+* access to a shared hosting running GNU/Linux
+* access to the server through ssh
+* a mysql database:<br />
 	db name:	aixada_db<br />
 	db user: 	aixada_db_user<br />
 	password:       aixada_db_password<br />
