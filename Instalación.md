@@ -1,4 +1,4 @@
-Instrucciones de instalación en español
+Instrucciones de instalación en español (mira las instrucciones más completas en [inglés](https://github.com/jmueller17/Aixada/wiki/Installation))
 
 ***
 
