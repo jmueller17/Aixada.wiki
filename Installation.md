@@ -6,8 +6,8 @@ Here are some installation instructions. ([Spanish](https://github.com/jmueller1
 2. You have access to the server through ssh
 3. You have a mysql database:<br />
 	db name:	aixada_db<br />
-	db user: 	aixada_db_user
-	password:       aixada_db_password
+	db user: 	aixada_db_user<br />
+	password:       aixada_db_password<br />
 4. Connect through ssh to the server and go to the web folder:
 	cd /var/www/elrial
 5. Download the (zipped) aixada master branch from github:
