@@ -6,31 +6,36 @@ Make sure you have:
 * access to a shared hosting running GNU/Linux
 * access to the server through ssh
 * a mysql database:<br />
-	db name:	aixada_db<br />
+	db name:	my_aixada_db_name<br />
 	db user: 	aixada_db_user<br />
 	password:       aixada_db_password<br />
 
-1. Connect through ssh to the server and go to the web folder:<br />
-	`cd /var/www/elrial`
-2. Download the (zipped) aixada master branch from github:<br />
-	`wget https://github.com/jmueller17/Aixada/archive/master.zip`
-3. Unzip the zip file:<br />
-	`unzip master.zip`
+1. Connect through ssh to the server and go to the web folder. Usually this is   
+	`cd /var/www/` or `cd public_html/`   
+2. Download the (zipped) aixada master branch from github:   
+	`wget https://github.com/jmueller17/Aixada/archive/master.zip`  
+3. Unzip the zip file:    
+	`unzip master.zip`  
 4. Now you have a new directory called Aixada-master/ which you may rename for example in
-"aixada":<br />
-	`mv Aixada-master aixada`
-5. Go into the directory and into its subdirectory /sql
-6. Open up the mysql command line:<br />
-	`mysql -u aixada_db_user -p`
-mysql will ask for the password and then we tell it which database to use:<br />
-	`>use aixada_db;`<br />`
-and load the installation database:<br />
-	`>source aixada_manual_install.sql;`<br />`
-	`>exit`<br />`
-And mysql exits saying "Bye".<br />
-7.  Go to local_config and rename the sample config file into config.php:<br />
+"aixada":   
+	`mv Aixada-master aixada`  
+5. Go into the directory and its sql/ subdirectory:   
+     `cd aixada/sql`   
+6. Connect to the mysql database with your user and password:   
+	`mysql -u aixada_db_user -p`  
+mysql will ask for the password. If your database exists, make sure the collation is correct with the following command:  
+        `>alter database my_aixada_db_name character set utf8 collate utf8_general_ci;`  
+If you have to create a new database for aixada, do so with the following command:   
+  `>create database my_aixada_db_name character set utf8 collate utf8_general_ci;`  
+then tell mysql to use it:   
+	`>use my_aixada_db_name;`    
+Now create the data tables and insert some default values:     
+	`>source aixada_manual_install.sql;`   
+A couple of messages should scroll down the screen, after which you can quit mysql:  
+	`>exit;`  
+7. Now go to local_config/ and rename the sample configuration file into config.php:  
 	`cp config.php.sample config.php`
-8. edit the config.php file with the database details and other config settings with your favourite editor (nano, vi, gedit, ..)
+8. edit the config.php file with the database details and other configuration settings with your favourite editor (nano, vi, gedit, pico,  ..)
 9. assure write access for these folders (depending on your server's configuration chmod 755 might be ok, or chmod 775):<br />
  `local_config/dbBkups/`   
  `local_config/reports/`  
