@@ -16,6 +16,7 @@ Aixada is an Open Source platform that helps people to organize an alternative c
 * User and cooperative member management. Keep track of addresses, telephones, and specific roles of members (participation in commissions, responsible for certain providers)
 * Product attributes include to types of tax, order and sell unit, responsible member among others 
 * jquery and jqueryui themeroller based interface
+* Import from xls, csv providers and products. Export to cvs, xml products, providers, members. 
 * Languages: English, Catalan, Spanish
 
 ## System requirements (tested with)
