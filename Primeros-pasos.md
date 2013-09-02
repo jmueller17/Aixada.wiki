@@ -3,7 +3,7 @@
 
 Al acceder como admin, al principio, no hay usuarios ni unidades familiares (UF).
 
-**A. ** Antes de crear usuario, hay que crear una UF que lo contenga:
+**A.** Antes de crear usuario, hay que crear una UF que lo contenga:
 
 1. Menu Gestionar -> UF & Miembros
 
@@ -13,7 +13,7 @@ Al acceder como admin, al principio, no hay usuarios ni unidades familiares (UF)
 
 Luego de creada la UF, entrar en ella, haciendo clic en su nombre y aparecerá sobre la parte superior derecha de la UF, un botón: "Nuevo miembro". 
 
-**B. ** Creación de miembro de UF
+**B.** Creación de miembro de UF
 
 1. Completar nombre, teléfono y correo (de forma obligatoria)
 
@@ -21,6 +21,13 @@ Luego de creada la UF, entrar en ella, haciendo clic en su nombre y aparecerá s
 
 El usuario queda creado.
 
-## Cómo crear un pedido
+## ¿Cómo crear un pedido?
 
-FIXME
+Para lograrlo deben estar creadas: 
+* UF y usuarios
+* Proveedores y productos
+
+Se deben **activar** productos para determinadas fechas. Para ellos: 
+
+1. Ir a Getsionar -> Productos -> Activar/desactivar
+2. Pensar en las fechas como "fechas de cierre" y marcar haciendo clic, las fechas de cierre para cada producto/proveedor
