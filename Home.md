@@ -32,6 +32,6 @@ Here are some [installation instructions](https://github.com/jmueller17/Aixada/w
 
 ## How to
 
-[Primeros pasos]
+[[Primeros pasos]]
 
 Here are some [video tutorials](http://vimeo.com/aixada) (in Catalan).
