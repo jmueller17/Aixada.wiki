@@ -1,5 +1,4 @@
-# Primeros pasos con Aixada
-## ¿Cómo crear un usuario?
+### ¿Cómo crear un usuario?
 
 Al acceder como admin, al principio, no hay usuarios ni unidades familiares (UF).
 
@@ -21,7 +20,7 @@ Luego de creada la UF, entrar en ella, haciendo clic en su nombre y aparecerá s
 
 El usuario queda creado.
 
-## ¿Cómo crear un pedido?
+### ¿Cómo crear un pedido?
 
 Para lograrlo deben estar creadas: 
 * UF y usuarios
