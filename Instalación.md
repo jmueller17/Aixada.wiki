@@ -75,3 +75,10 @@ Solución: incrementa la memoria asignada a _stack trace_ en el archivo de confi
 
 Reinicia el cliente mySQL y listo.
 
+# Envío de correos
+
+Para que el sistema envía correos de notificacion (lo hará a través de php) deberán estar configuradas dos variables en el local_config/config.php
+
+$internet_connection=true
+
+$email_orders=true
