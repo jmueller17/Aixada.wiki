@@ -34,4 +34,6 @@ Here are some [installation instructions](https://github.com/jmueller17/Aixada/w
 
 [[Primeros pasos]]
 
+[[Unidades de medida y peso]]
+
 Here are some [video tutorials](http://vimeo.com/aixada) (in Catalan).
