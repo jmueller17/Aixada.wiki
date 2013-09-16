@@ -39,4 +39,4 @@ Here are some [installation instructions](https://github.com/jmueller17/Aixada/w
 Here are some [video tutorials](http://vimeo.com/aixada) (in Catalan).
 
 ## Network
-[List of cooperatives] using the platform (https://github.com/jmueller17/Aixada/wiki/Lista-de-coopes)
+[List of cooperatives] (https://github.com/jmueller17/Aixada/wiki/Lista-de-coopes) using the platform
