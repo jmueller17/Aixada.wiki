@@ -11,6 +11,7 @@ Fase: (explorando | adaptando | usando desde)
 
 Zona: Girona Capital    
 Contacte: Manel Benito (manel_benito@yahoo.es)
+
 Diferències, canvis introduits: S'han fet petites adaptacions del codi original de l'Aixada per poder adaptar-lo a la nostra cooperativa. La gestió  de la caixa i la validació de les cistelles només la pot fer la Comissió d'Economia. No es pot comprar ja que no disposem d'estoc, de manera que s'ha desactivat l'opció de Compra. Només es poden fer comandes. S'han modificat els informes per enviar les comandes als nostres proveïdors en format pdf. Per més informació, no dubteu en contactar amb nosaltres. Salut i bons aliments!   
 Link al Fork: https://github.com/mbenito/Aixada   
 Fase: En ús desde fa 4 mesos.  
@@ -19,6 +20,7 @@ Fase: En ús desde fa 4 mesos.
 
 Zona: Barcelona capital    
 Contacte: Aitor Medrano (am@aitormedrano.com) e Ismael Bartolomé (ismael.bartolome@gmail.com)
+
 Diferències, canvis introduïts: S'han fet petites adaptacions del codi original de l'Aixada per poder adaptar-lo a la nostra cooperativa. Principalment, hem afegit la possibilitat de calcular el preu del transport per un proveïdor que ho te. És un preu fixe per lliurament que es distribueix entre les unitats familiars segons el numero de productes que hagin demanat d'aquest proveïdor. 
  
 Link al Fork: https://github.com/ismaelbartolome/Aixada   
