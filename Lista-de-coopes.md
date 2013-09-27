@@ -27,5 +27,5 @@ Diferències, canvis introduïts: S'han fet petites adaptacions del codi origina
 * Només hi ha un torn.
 
  
-Link al Fork: https://github.com/ismaelbartolome/Aixada   
+Link al Fork: https://github.com/ismaelbartolome/Aixada/tree/master_costes  
 Fase: En ús des de setembre de 2013.  
