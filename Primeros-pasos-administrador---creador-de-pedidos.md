@@ -30,10 +30,3 @@ Se deben **activar** productos para determinadas fechas. Para ellos:
 
 1. Ir a Getsionar -> Productos -> Activar/desactivar
 2. Pensar en las fechas como "fechas de cierre" y marcar haciendo clic, las fechas de cierre para cada producto/proveedor
-
-### ¿Cómo pedir?
-
-1. Hacer clic en "Siguente pedido"
-2. Seleccionar "Por proveedor" o "Por categoría de productos"
-3. Completar las cantidades de cada producto y al hacer clic fuera o tabulador, la cantidad queda ingresada
-4. Finalmente en el panel de resumen (a la derecha), hacer clic en "Guardar"
