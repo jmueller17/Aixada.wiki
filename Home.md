@@ -32,9 +32,11 @@ Here are some [installation instructions](https://github.com/jmueller17/Aixada/w
 
 ## How to
 
-[[Primeros pasos]]
+[[Primeros pasos de administración de usuarios y creación de pedidos|Primeros-pasos-administrador---creador-de-pedidos]]
 
 [[Unidades de medida y peso]]
+
+[[Breve explicación de Roles y permisos|roles-y-permisos]]
 
 Here are some [video tutorials](http://vimeo.com/aixada) (in Catalan).
 
