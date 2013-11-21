@@ -38,6 +38,12 @@ Here are some [installation instructions](https://github.com/jmueller17/Aixada/w
 
 [[Breve explicación de Roles y permisos|roles-y-permisos]]
 
+[Tutorial Sóc Responsable de la Caixa] (https://docs.google.com/document/d/1dQDFn2zXv7wjsu7MO0GkxdXojanY0dzJjnGdgVuM2eU/edit?usp=drive_web) fet per Coope Lo Fato. 
+
+[Tutorial Sóc Responsable de Producte] (https://docs.google.com/document/d/1m4Cnh8uJg4MbgWF0FpGsgMBBNjs7-fXGtxyE0zjzkUo/edit?usp=drive_web) fet per Lo Fato. 
+
+[Tutorial usuari Consumidor] (https://docs.google.com/document/d/1HS46u05aIkyFoFIdCEOLVOx3Q1_6IxA3KAos2nPMrwQ/edit?usp=drive_web) fet per Lo Fato. 
+
 Here are some [video tutorials](http://vimeo.com/aixada) (in Catalan).
 
 ## Network
