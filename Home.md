@@ -48,3 +48,5 @@ Here are some [video tutorials](http://vimeo.com/aixada) (in Catalan).
 
 ## Network
 [List of cooperatives] (https://github.com/jmueller17/Aixada/wiki/Lista-de-coopes) using the platform
+
+[List of similar software platforms](https://github.com/jmueller17/Aixada/wiki/Other-platforms)
