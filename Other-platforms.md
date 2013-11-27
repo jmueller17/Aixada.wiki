@@ -1,8 +1,7 @@
-
 ## xarxesconsum
-En la Cooperativa Integral Estraperlo vamos a usar una herramienta web para la gestión de pedidos de nuestro grupo de consumo. Ha sido desarrollada en PHP por la gente de Atornallom y tienen una instalación para pruebas en http://atornallom.cc/xarxespruebas/. El código está publicado en https://github.com/maistanet/xarxesconsum con licencia GPL.
+En la Cooperativa Integral Estraperlo vamos a usar una herramienta web para la gestión de pedidos de nuestro grupo de consumo. Ha sido desarrollada en PHP por la gente de Atornallom y tienen una instalación para pruebas en http://atornallom.cc/xarxespruebas/. El [código](https://github.com/maistanet/xarxesconsum) está publicado con licencia GPL en github.
 
-##[Katuma][https://github.com/coopdevs/katuma]
+##[Katuma](https://github.com/coopdevs/katuma)
 Ruby on Rails
 
 ##[Karakolas](http://www.karakolas.org/)
@@ -15,4 +14,3 @@ Karakolas es una aplicación de software libre que facilita la gestión de los g
 ##[Farmersweb] (https://www.farmersweb.com/)
 ##[Aplicoop] (http://sourceforge.net/projects/aplicoop/)
 ##[LocalHarvest](http://www.localharvest.org/csa/)
-
