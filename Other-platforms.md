@@ -5,7 +5,7 @@ En la Cooperativa Integral Estraperlo vamos a usar una herramienta web para la g
 Ruby on Rails
 
 ##[Karakolas](http://www.karakolas.org/)
-Karakolas es una aplicación de software libre que facilita la gestión de los grupos de consumo y su coordinación con otros grupos. El programa está pensado para una gestión sencilla de los pedidos individuales y colectivos e incorpora algunas herramientas que mejoran cuestiones logísticas, como el transporte compartido entre grupos de consumo.
+Karakolas es una aplicación de software libre que facilita la gestión de los grupos de consumo y su coordinación con otros grupos. El programa está pensado para una gestión sencilla de los pedidos individuales y colectivos e incorpora algunas herramientas que mejoran cuestiones logísticas, como el transporte compartido entre grupos de consumo. Hecho en Phyton y la herramienta Web2py.
 
 ##[Foodnetwork](https://github.com/jmueller17/Aixada/wiki/Foodnetwork) 
 ##[Grupo a grupo](http://grupoagrupo.net/)
