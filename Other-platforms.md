@@ -1,4 +1,7 @@
-## xarxesconsum
+##[letxuga](https://bitbucket.org/enkiduCoop/letxuga)
+Letxuga is a Django based project for the management of delivery activities for agroecological co-ops and groups. It was created by Enkidu Coop under the umbrella of the Co-Op group Las Indias.
+
+##[xarxesconsum](https://github.com/maistanet/xarxesconsum)
 En la Cooperativa Integral Estraperlo vamos a usar una herramienta web para la gestión de pedidos de nuestro grupo de consumo. Ha sido desarrollada en PHP por la gente de Atornallom y tienen una instalación para pruebas en http://atornallom.cc/xarxespruebas/. El [código](https://github.com/maistanet/xarxesconsum) está publicado con licencia GPL en github.
 
 ##[Katuma](https://github.com/coopdevs/katuma)
