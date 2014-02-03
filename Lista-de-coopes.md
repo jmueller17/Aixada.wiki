@@ -28,8 +28,8 @@ Contacto: Eloi erueloi@gmail.com
 Fase: exploració 
 
 
-** El Rusc **
-Zone: Barcelona, Gracia 
+**El Rusc** 
+Zona: Barcelona, Gracia 
 Contacto: Borja (harremanetan@yahoo.es)
 Fase: En ús des de gener 2014. 
 
