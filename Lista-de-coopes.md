@@ -18,6 +18,8 @@ Diferències, canvis introduïts: S'han fet petites adaptacions del codi origina
 * Hem afegit la possibilitat de calcular el preu del transport per un proveïdor que ho te. És un preu fixe per lliurament que es distribueix entre les unitats familiars segons el numero de productes  que s'hagin demanat d'aquest proveïdor o el seu cost. 
 * S'han desactivat les opciones de compra directa.
 * Només hi ha un torn.
+Link al Fork: https://github.com/ismaelbartolome/Aixada/tree/master_costes  
+Fase: En ús des de setembre de 2013. 
 
 
 **Lo Fato**  
@@ -25,6 +27,11 @@ Zona: Lleida Capital
 Contacto: Eloi erueloi@gmail.com      
 Fase: exploració 
 
+
+** El Rusc **
+Zone: Barcelona, Gracia 
+Contacto: Borja (harremanetan@yahoo.es)
+Fase: En ús des de gener 2014. 
+
  
-Link al Fork: https://github.com/ismaelbartolome/Aixada/tree/master_costes  
-Fase: En ús des de setembre de 2013.  
+ 
