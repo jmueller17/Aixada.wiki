@@ -1,7 +1,7 @@
 Para facilitar el intercambio de experiencias y hacer red, aquí una lista de las cooperativas que usan la herramienta. 
 
 
-**Olidecoop** 
+**Olidecoop**   
 Zona: Girona Capital    
 Contacte: Manel Benito (manel_benito@yahoo.es)
 
@@ -26,12 +26,13 @@ Fase: En ús des de setembre de 2013.
 Zona: Lleida Capital      
 Contacto: Eloi erueloi@gmail.com      
 Fase: exploració 
+  
+  
 
-
-**El Rusc** 
-Zona: Barcelona, Gracia 
-Contacto: Borja (harremanetan@yahoo.es)
-Fase: En ús des de gener 2014. 
+**El Rusc**  
+Zona: Barcelona, Gracia  
+Contacto: Borja (harremanetan@yahoo.es)  
+Fase: En ús des de gener 2014.  
 
  
  
