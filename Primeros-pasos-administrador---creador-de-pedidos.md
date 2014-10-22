@@ -4,7 +4,7 @@ Al acceder como admin, al principio, no hay usuarios ni unidades familiares (UF)
 
 **A.** Antes de crear usuario, hay que crear una UF que lo contenga:
 
-1. Menu Gestionar -> UF & Miembros
+1. Menú Gestionar -> UF & Miembros
 
 2. En la parte superior derecha, aparecerá un botón para crear nueva UF: Nueva unidad familiar...
 
@@ -28,5 +28,5 @@ Para lograrlo deben estar creadas:
 
 Se deben **activar** productos para determinadas fechas. Para ellos: 
 
-1. Ir a Getsionar -> Productos -> Activar/desactivar
+1. Ir a Gestionar -> Productos -> Activar/desactivar
 2. Pensar en las fechas como "fechas de cierre" y marcar haciendo clic, las fechas de cierre para cada producto/proveedor
