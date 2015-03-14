@@ -34,5 +34,22 @@ Zona: Barcelona, Gracia
 Contacto: Borja (harremanetan@yahoo.es)  
 Fase: En ús des de gener 2014.  
 
- 
+
+**La Cistella** i **Travalera**  
+Zona: Barcelona, Castelldefels  
+Fase: En ús des de desembre 2014 (però basat en `master` de març 2015)
+
+* S'han desactivat les opcions de compra directa.
+* Només hi ha un torn.
+* Mostrar el balanços de totes les UF a `report_torn.php`
+* Informes per fer el repartiment sense PC.  
+* Informes de directori (telèfons i emails del proveïdors i UF)
+* Torns edició i informe (els torns *data* i *UF* es guarden és un nova taula)
+* Backup MySql des de Aixada evitant l'us de scripts per que funcioni sempre.
+
+Vincle a la bifurcació: [github.com/jorix/Aixada](https://github.com/jorix/Aixada)  (es diu laCistella*xxx* on *xxx* es un sufix que varia, **Travalera** usa la mateixa branca)  
+
+
+
+
  
