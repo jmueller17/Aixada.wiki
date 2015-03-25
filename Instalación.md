@@ -9,7 +9,7 @@ Instrucciones de instalación en español (mira las instrucciones más completas
 * Crea una base de datos con estos parámetros:
 
   `>create database myaixada;`  
-  `>alter schema myaixada default collate utf8_general_ci;`  
+  `>alter database myaixada character set utf8 collate utf8_general_ci;`  
   `>use myaixada;`  
 
 * Ejecuta el comando _source_ en el archivo de instalación manual:
