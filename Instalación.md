@@ -9,6 +9,7 @@ Instrucciones de instalación en español (mira las instrucciones más completas
 * Crea una base de datos con estos parámetros:
 
   `>create database myaixada;`  
+  `>alter schema myaixada default collate utf8_general_ci;`  
   `>use myaixada;`  
 
 * Ejecuta el comando _source_ en el archivo de instalación manual:
@@ -36,8 +37,10 @@ Si no tienes acceso a la ventana de Terminal, otra opción es realizar la instal
 * Edita el archivo local_config/config.php y actualiza los campos db_name, db_user, db_password con los parámetros de la base de datos que vas a usar. 
 * A continuación, carga todos los archivos al servidor con un cliente que admita sFTP, ya que si usas  FTP normal, los enlaces simbólicos se perderán. Más abajo se explica cómo solucionar este problema con la transmisión por FTP.
 
-* Accede a phpMyAdmin, selecciona la base de datos donde quieres instalar Aixada e importa los siguientes achivos:
+* Accede a phpMyAdmin, selecciona la base de datos donde quieres instalar Aixada:  
+  * En la pestaña *Opciones* cambia la opción *Cotejamiento* a `utf8_general_ci`
 
+  * Importa los siguientes achivos:  
    `sql/aixada.sql`    
    `sql/setup/aixada_insert_defaults.sql`    
    `sql/setup/aixada_insert_default_user.sql`   
