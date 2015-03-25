@@ -23,10 +23,11 @@ Make sure you have:
      `cd aixada/sql`   
 6. Connect to the mysql database with your user and password:   
 	`mysql -u aixada_db_user -p`  
-mysql will ask for the password. If your database exists, make sure the collation is correct with the following command:  
-        `>alter database my_aixada_db_name character set utf8 collate utf8_general_ci;`  
-If you have to create a new database for aixada, do so with the following command:   
-  `>create database my_aixada_db_name character set utf8 collate utf8_general_ci;`  
+mysql will ask for the password.  
+  If your database exists, **make sure** the collation is correct with the following command:  
+    `>alter database my_aixada_db_name character set utf8 collate utf8_general_ci;`   
+  If you have to create a new database for aixada, do so with the following command:   
+    `>create database my_aixada_db_name character set utf8 collate utf8_general_ci;`  
 then tell mysql to use it:   
 	`>use my_aixada_db_name;`    
 Now create the data tables and insert some default values:     
@@ -53,11 +54,13 @@ Done! Go to your website yourwebsite.org/aixada and if all went ok you should se
 If you don't have access to a terminal window a second option consists of installing manually via a web-based interface to the database such as phpMyAdmin. This is a bit more laborous but still works. 
 
 * Download all files to your computer. Edit local_config/config.php file and update the db_name, db_user, db_password fields with your current settings. Now upload all files to your remote host with sFTP (if you use plain FTP the symbolic links will get lost. See below).
-* Open your phpMyAdmin interface, choose the database where you want to install Aixada and start to import the following files: 
-`sql/aixada.sql`    
-`sql/setup/aixada_insert_defaults.sql`    
-`sql/setup/aixada_insert_default_user.sql`   
-`sql/setup/aixada_queries_all.sql`   
+* Open your phpMyAdmin interface, choose the database where you want to install Aixada and:  
+  1. Change collate database: on tab *Operations* set option *Collation* to `utf8_general_ci`  
+  2. Start to import the following files:  
+  `sql/aixada.sql`    
+  `sql/setup/aixada_insert_defaults.sql`    
+  `sql/setup/aixada_insert_default_user.sql`   
+  `sql/setup/aixada_queries_all.sql`   
 
 * Make sure the following folders have write access (with FileZilla for example right-click on the corresponding folder and select File Permissions.. from the context menu):   
  `local_config/dbBkups/`   
