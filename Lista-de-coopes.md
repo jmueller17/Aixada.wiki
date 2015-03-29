@@ -49,7 +49,10 @@ Fase: En ús des de desembre 2014 (però basat en `master` de març 2015)
 
 Vincle a la bifurcació: [github.com/jorix/Aixada](https://github.com/jorix/Aixada)  (es diu laCistella*xxx* on *xxx* es un sufix que varia, **Travalera** usa la mateixa branca)  
 
-
+**Lo Cabàs**  
+Zona: Amposta. Terres de l'Ebre. Tarragona.      
+Contacto: info@locabas.org      
+Fase: en proves
 
 
  
