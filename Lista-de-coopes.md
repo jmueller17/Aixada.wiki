@@ -52,7 +52,10 @@ Vincle a la bifurcació: [github.com/jorix/Aixada](https://github.com/jorix/Aixa
 **Lo Cabàs**  
 Zona: Amposta. Terres de l'Ebre. Tarragona.      
 Contacto: info@locabas.org      
-Fase: en proves
+Fase: En ús des de febrer de 2015
 
+* S'ha desactivat l'opció de compra directa.
+* S'ha adaptat la imatge corportativa a la de Lo Cabàs
 
+Vincle a la bifurcació: [github.com/LoCabas/Aixada](https://github.com/LoCabas/Aixada)
  
