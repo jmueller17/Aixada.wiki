@@ -39,15 +39,14 @@ Fase: En ús des de gener 2014.
 Zona: Barcelona, Castelldefels  
 Fase: En ús des de desembre 2014 (però basat en `master` de març 2015)
 
-* S'han desactivat les opcions de compra directa.
-* Només hi ha un torn.
-* Mostrar el balanços de totes les UF a `report_torn.php`
+* S'han desactivat les opcions de compra directa (per `config.php`)
+* Use la validació directa de comandes als distribuir (per `config.php`)
 * Informes per fer el repartiment sense PC.  
 * Informes de directori (telèfons i emails del proveïdors i UF)
 * Torns edició i informe (els torns *data* i *UF* es guarden és un nova taula)
-* Backup MySql des de Aixada evitant l'us de scripts per que funcioni sempre.
+* Backup MySql des de Aixada evitant l'us de scripts per que funcioni sempre (per `config.php`)
 
-Vincle a la bifurcació: [github.com/jorix/Aixada](https://github.com/jorix/Aixada)  (es diu laCistella*xxx* on *xxx* es un sufix que varia, **Travalera** usa la mateixa branca)  
+Vincle a la bifurcació: [github.com/jorix/Aixada/tree/laCistella-master](https://github.com/jorix/Aixada/tree/laCistella-master)  (Nosaltres **Travalera** usem la mateixa branca)  
 
 **Lo Cabàs**  
 Zona: Amposta. Terres de l'Ebre. Tarragona.      
