@@ -36,8 +36,8 @@ Fase: En ús des de gener 2014.
 
 
 **La Cistella** i **Travalera**  
-Zona: Barcelona, Castelldefels
-Contecte: (cistellasostenible@gmal.com)
+Zona: Barcelona, Castelldefels 
+Contecte: (cistellasostenible@gmal.com) 
 Fase: En ús des de desembre 2014 (però basat en `master` de juliol 2015)
 
 * S'han desactivat les opcions de compra directa (per `config.php`)
