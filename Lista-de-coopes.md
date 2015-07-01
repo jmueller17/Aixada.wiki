@@ -37,7 +37,7 @@ Fase: En ús des de gener 2014.
 
 **La Cistella** i **Travalera**  
 Zona: Barcelona, Castelldefels  
-Fase: En ús des de desembre 2014 (però basat en `master` de març 2015)
+Fase: En ús des de desembre 2014 (però basat en `master` de juliol 2015)
 
 * S'han desactivat les opcions de compra directa (per `config.php`)
 * Usem la validació directa de comandes als distribuir (per `config.php`)
