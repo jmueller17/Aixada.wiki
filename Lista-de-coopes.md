@@ -59,9 +59,13 @@ Fase: En ús des de febrer de 2015
 Vincle a la bifurcació: [github.com/LoCabas/Aixada](https://github.com/LoCabas/Aixada)
 
 **La Guixa**
+
 Zona: Bages, Manresa 
-Contecte: (laguixamanresa@gmail.com) 
+
+Contacte: (laguixamanresa@gmail.com) 
+
 Fase: En ús des de setembre 2015 
+
 Utilitzem també la branca Cistella-master 
 Vincle a la bifurcació: [github.com/jorix/Aixada/tree/laCistella-master](https://github.com/jorix/Aixada/tree/laCistella-master)
  
