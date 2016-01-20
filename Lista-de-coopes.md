@@ -56,6 +56,12 @@ Fase: En ús des de febrer de 2015
 
 * S'ha desactivat l'opció de compra directa.
 * S'ha adaptat la imatge corportativa a la de Lo Cabàs
-
 Vincle a la bifurcació: [github.com/LoCabas/Aixada](https://github.com/LoCabas/Aixada)
+
+**La Guixa**
+Zona: Bages, Manresa 
+Contecte: (laguixamanresa@gmail.com) 
+Fase: En ús des de setembre 2015 
+Utilitzem també la branca Cistella-master 
+Vincle a la bifurcació: [github.com/jorix/Aixada/tree/laCistella-master](https://github.com/jorix/Aixada/tree/laCistella-master)
  
