@@ -10,6 +10,9 @@ Ruby on Rails
 ##[Karakolas](http://www.karakolas.org/)
 Karakolas es una aplicación de software libre que facilita la gestión de los grupos de consumo y su coordinación con otros grupos. El programa está pensado para una gestión sencilla de los pedidos individuales y colectivos e incorpora algunas herramientas que mejoran cuestiones logísticas, como el transporte compartido entre grupos de consumo. Hecho en Phyton y la herramienta Web2py.
 
+##[Broquil](https://github.com/tiendan/broquil)
+Broquil es un sistema de gestión para cooperativas de consumo, basado en Django y desarrollado en Barcelona. Fue diseñado para cooperativas que no usan cestas cerradas, y que permiten a las socias a elegir entre la oferta de productos.
+
 ##[Foodnetwork](https://github.com/jmueller17/Aixada/wiki/Foodnetwork) 
 ##[Grupo a grupo](http://grupoagrupo.net/)
 ##[Wholeshare EEUU] (http://www.wholeshare.com/)
