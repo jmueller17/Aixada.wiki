@@ -50,8 +50,8 @@ Fase: En ús des de desembre 2014 (però basat en `master` de juliol 2015)
 Vincle a la bifurcació: [github.com/jorix/Aixada/tree/laCistella-master](https://github.com/jorix/Aixada/tree/laCistella-master)  (nosaltres i *Travalera* usem la mateixa branca)  
 
 **Lo Cabàs**  
-Zona: Amposta. Terres de l'Ebre. Tarragona.      
-Contacto: info@locabas.org      
+Zona: Amposta. Terres de l'Ebre. Tarragona.
+Contacto: info@locabas.org
 Fase: En ús des de febrer de 2015
 
 * S'ha desactivat l'opció de compra directa.
@@ -60,12 +60,18 @@ Vincle a la bifurcació: [github.com/LoCabas/Aixada](https://github.com/LoCabas/
 
 **La Guixa**
 
-Zona: Bages, Manresa 
+Zona: Bages, Manresa
 
-Contacte: (laguixamanresa@gmail.com) 
+Contacte: (laguixamanresa@gmail.com)
 
-Fase: En ús des de setembre 2015 
+Fase: En ús des de setembre 2015
 
-Utilitzem també la branca Cistella-master 
+Utilitzem també la branca Cistella-master
 Vincle a la bifurcació: [github.com/jorix/Aixada/tree/laCistella-master](https://github.com/jorix/Aixada/tree/laCistella-master)
- 
+
+**La Vianda**
+Zona: Roquetes. Terres de l'Ebre. Tarragona.
+Contacto: cecilethvnt@gmail.com
+Fase: En ús des de desembre de 2015
+
+Vincle a la bifurcació: [github.com/LoCabas/Aixada](https://github.com/LoCabas/Aixada)
