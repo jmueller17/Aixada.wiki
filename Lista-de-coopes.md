@@ -83,4 +83,4 @@ Contacto: cecilethvnt@gmail.com
 Fase: En ús des de desembre de 2015
 
 
-Vincle a la bifurcació: [github.com/LoCabas/Aixada](https://github.com/LoCabas/Aixada)
+Vincle a la bifurcació: [https://github.com/davidromani/Aixada](https://github.com/davidromani/Aixada)
