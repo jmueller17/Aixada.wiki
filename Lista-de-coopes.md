@@ -66,7 +66,7 @@ Vincle a la bifurcació: [github.com/LoCabas/Aixada](https://github.com/LoCabas/
 
 Zona: Bages, Santpedor
 
-Contacte: (mingu_mg@yahoo.es)
+Contacte: Mingu Manubens (mingu_mg@yahoo.es)
 
 Fase: En ús des de setembre 2018
 
