@@ -62,6 +62,18 @@ Fase: En ús des de febrer de 2015
 
 Vincle a la bifurcació: [github.com/LoCabas/Aixada](https://github.com/LoCabas/Aixada)
 
+**La Granera Santpedor SCCL**
+
+Zona: Bages, Santpedor
+
+Contacte: (mingu_mg@yahoo.es)
+
+Fase: En ús des de setembre 2018
+
+Utilitzem també la branca Cistella-master
+
+Vincle a la bifurcació: [github.com/jorix/Aixada/tree/laCistella-master](https://github.com/jorix/Aixada/tree/laCistella-master)
+
 **La Guixa**
 
 Zona: Bages, Manresa
