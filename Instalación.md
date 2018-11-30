@@ -1,4 +1,8 @@
-# Pasos previos (común)
+# Instalación de Aixada
+
+Para procedimiento de actualización ver [[Actualización]].
+
+## Pasos previos (común)
 
 * Descarga todos los archivos Aixada a al directorio de tu servidor PHP donde vas a usar Aixada.  
 (se requiere PHP5 versión 5.3 como mínimo)
@@ -19,7 +23,7 @@ Ya puedes continuar la instalación...
 
 **ATENCIÓN**: Cuando termines la instalación se habrá creado un usuario por defecto `admin` con la contraseña `admin`. Deberías cambiar la contraseña de este usuario al acceder por primera vez. Esta opción se encuentra en el menú *Mi cuenta*->*Cambia la contraseña*.
 
-# Instalación automática (vía web)
+## Instalación automática (vía web)
 
 * Desde el navegador accede a la pagina `install.php` de tu directorio Aixada.  
   (al abrir puede aparecer un aviso en amarillo diciendo `symbolic link...copied`, tranquilo todo va bien!)
@@ -29,7 +33,7 @@ Ya puedes continuar la instalación...
 
 ¡Ya está!
 
-# Si usas instalación manual ten en cuenta:
+## Si usas instalación manual ten en cuenta:
 
 * Carga todos los archivos al servidor con un cliente que admita sFTP para conservar los enlaces simbólicos.  
 
@@ -41,7 +45,7 @@ Ya puedes continuar la instalación...
   `css/ui-themes/ui-lightness/jquery-ui-1.8.20.custom.css -> css/ui-themes/ui-lightness/jqueryui.css`  
   `css/ui-themes/smoothness/jquery-ui-1.8.20.custom.css -> css/ui-themes/smoothness/jqueryui.css` 
 
-# Instalación manual en terminal.
+## Instalación manual en terminal.
 
 * Abre una ventana de terminal y ve a la carpeta `sql`.
 
@@ -54,7 +58,7 @@ Ya puedes continuar la instalación...
 
 ¡Ya está!
 
-# Instalación manual (usando phpMyAdmin)
+## Instalación manual (usando phpMyAdmin)
 
 Si no tienes acceso a la ventana de terminal, otra opción es realizar la instalación manual desde una interfaz web con phpMyAdmin.
 
@@ -69,7 +73,7 @@ Si no tienes acceso a la ventana de terminal, otra opción es realizar la instal
 
 ***
 
-# Posibles problemas
+## Posibles problemas
 
 Mensaje de error:
 MySQL stack trace error: MySQL needs a bigger stack trace than the default value contained in many installs due to the stored procedures. 
@@ -80,7 +84,7 @@ Solución: incrementa la memoria asignada a _stack trace_ en el archivo de confi
 
 Reinicia el cliente mySQL y listo.
 
-# Envío de correos
+## Envío de correos
 
 * Deberán estar configuradas en el `local_config/config.php`  
   `$internet_connection=true`  
