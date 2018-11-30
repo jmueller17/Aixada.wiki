@@ -6,7 +6,7 @@
 * Accede a tu cliente de MySQL y crea una base de datos `>create database myaixada;` o usa la que el host te ha proporcionado.
 
 * A continuación, haz una copia de `local_config/config.sample.php`, cambia el nombre a `config.php`.  
-Abre ese mismo archivo 'local_config/config.php' y actualiza los campos: `$db_name`, `$db_user`, `$db_password` con los parámetros de la base de datos donde quieres instalar Aixada.
+Abre el archivo 'local_config/config.php' y actualiza los campos: `$db_name`, `$db_user`, `$db_password` con los parámetros de la base de datos donde quieres instalar Aixada.
 
 * Comprueba que los siguientes directorios tengan permiso de escritura:  
  `local_config/dbBkups/`   
