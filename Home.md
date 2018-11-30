@@ -26,9 +26,9 @@ Aixada is an Open Source platform that helps people to organize an alternative c
 
 ## Installation
 
-Here are some [installation instructions](https://github.com/jmueller17/Aixada/wiki/Installation).
-
-[Instrucciones de instalación en español](https://github.com/jmueller17/Aixada/wiki/Instalaci%C3%B3n). 
+Here are some installation instructions: 
+ * [[in English|Installation]].
+ * [[en español (más detallado)|Instalación]]. 
 
 ## How to
 
@@ -38,15 +38,15 @@ Here are some [installation instructions](https://github.com/jmueller17/Aixada/w
 
 [[Breve explicación de Roles y permisos|roles-y-permisos]]
 
-[Tutorial Sóc Responsable de la Caixa] (https://docs.google.com/document/d/1dQDFn2zXv7wjsu7MO0GkxdXojanY0dzJjnGdgVuM2eU/edit?usp=drive_web) fet per Coope Lo Fato. 
+[Tutorial Sóc Responsable de la Caixa](https://docs.google.com/document/d/1dQDFn2zXv7wjsu7MO0GkxdXojanY0dzJjnGdgVuM2eU/edit?usp=drive_web) (fet per Coope Lo Fato)
 
-[Tutorial Sóc Responsable de Producte] (https://docs.google.com/document/d/1m4Cnh8uJg4MbgWF0FpGsgMBBNjs7-fXGtxyE0zjzkUo/edit?usp=drive_web) fet per Lo Fato. 
+[Tutorial Sóc Responsable de Producte](https://docs.google.com/document/d/1m4Cnh8uJg4MbgWF0FpGsgMBBNjs7-fXGtxyE0zjzkUo/edit?usp=drive_web) (fet per Lo Fato)
 
-[Tutorial usuari Consumidor] (https://docs.google.com/document/d/1HS46u05aIkyFoFIdCEOLVOx3Q1_6IxA3KAos2nPMrwQ/edit?usp=drive_web) fet per Lo Fato. 
+[Tutorial usuari Consumidor](https://docs.google.com/document/d/1HS46u05aIkyFoFIdCEOLVOx3Q1_6IxA3KAos2nPMrwQ/edit?usp=drive_web) (fet per Lo Fato)
 
 Here are some [video tutorials](http://vimeo.com/aixada) (in Catalan).
 
 ## Network
-[List of cooperatives] (https://github.com/jmueller17/Aixada/wiki/Lista-de-coopes) using the platform
+[List of cooperatives using Aixada](https://github.com/jmueller17/Aixada/wiki/Lista-de-coopes)
 
 [List of similar software platforms](https://github.com/jmueller17/Aixada/wiki/Other-platforms)
