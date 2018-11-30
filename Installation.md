@@ -1,4 +1,7 @@
-Here are some installation instructions. ([Spanish](https://github.com/jmueller17/Aixada/wiki/Instalaci%C3%B3n))
+## Automatic install (web based)
+
+* Using `install.php`.  
+  See [Spanish](https://github.com/jmueller17/Aixada/wiki/Instalaci%C3%B3n) installation instructions. 
 
 ## Manual install (terminal)
 
@@ -78,11 +81,6 @@ If your host does not support SFTP you need to rename the following files since 
 6. `css/ui-themes/smoothness/jquery-ui-1.8.20.custom.css -> css/ui-themes/smoothness/jqueryui.css`
 
 Now you should be able to logon with the default user "admin" and default password "admin". Be sure to change your password straight away: My Account > Change Password.
-
-
-
-## Automatic install (web based)
-Forthcoming: Using the install.php file ...
 
 
 ## Known issues
