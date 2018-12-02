@@ -6,6 +6,8 @@
 
 ## Instalación automática (vía web)
 
+*NOTA: El podrecimiento detecta el estado actual de BD y solo actualiza lo que falta.*
+
 * Desde el navegador accede a la pagina `install.php` de tu directorio Aixada.  
    (al abrir puede aparecer un aviso en amarillo diciendo `symbolic link...copied`, tranquilo todo va bien!)
 
@@ -21,9 +23,10 @@
 
 * Ver apartado "[Si usas instalación manual ten en cuenta](https://github.com/jmueller17/Aixada/wiki/Instalaci%C3%B3n#si-usas-instalaci%C3%B3n-manual-ten-en-cuenta)" (de la instalación)
 
-* Abre phpMyAdmin y accede a la base de datos donde tienes instalado Aixada:
-  1. Comprueba que exista la tabla '`aixada_price`', en caso afirmativo continua con el paso 2.
-  2. selecciona la base de datos donde está instalado Aixada e importa los siguientes archivos:  
+* Abre phpMyAdmin y accede a la base de datos donde tienes instalado Aixada:  
+*NOTA: El podrecimiento `dbUpgradeTo2.8.sql` detecta el estado actual de BD y solo actualiza lo que falta.*
+  1. Comprueba que exista la tabla '`aixada_price`', en caso afirmativo continua con el paso ii.
+  2. Selecciona la base de datos donde está instalado Aixada e importa los siguientes archivos:  
    `dbUpgradeTo2.8.sql`   
    `sql/setup/aixada_queries_all.sql`
 
