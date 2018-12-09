@@ -8,6 +8,8 @@
 
 *NOTA: El podrecimiento detecta el estado actual de BD y solo actualiza lo que falta.*
 
+* Identificate en tu Aixada cun un usuario con el rol de *Comisión Informática*
+
 * Desde el navegador accede a la pagina `install.php` de tu directorio Aixada.  
    (al abrir puede aparecer un aviso en amarillo diciendo `symbolic link...copied`, tranquilo todo va bien!)
 
