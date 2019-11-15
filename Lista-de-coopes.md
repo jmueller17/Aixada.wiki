@@ -105,7 +105,7 @@ Web: [panxacontenta.org](https://www.panxacontenta.org/)
 
 Contacte tècnic: [eduponte](https://github.com/eduponte)
 
-Cotnacte coope: &#104;&#111;&#108;&#097;&#064;&#112;&#097;&#110;&#120;&#097;&#099;&#111;&#110;&#116;&#101;&#110;&#116;&#097;&#046;&#111;&#114;&#103;
+Contacte coope: &#104;&#111;&#108;&#097;&#064;&#112;&#097;&#110;&#120;&#097;&#099;&#111;&#110;&#116;&#101;&#110;&#116;&#097;&#046;&#111;&#114;&#103;
 
 Fase: Proves iniciades el novembre del 2019
 
