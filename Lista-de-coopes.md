@@ -96,3 +96,17 @@ Fase: En ús des de desembre de 2015
 
 
 Vincle a la bifurcació: [https://github.com/davidromani/Aixada](https://github.com/davidromani/Aixada)
+
+**Panxacontenta**
+
+Zona: Sants, Barcelona
+
+Web: [panxacontenta.org](https://www.panxacontenta.org/)
+
+Contacte tècnic: [eduponte](https://github.com/eduponte)
+
+Cotnacte coope: &#104;&#111;&#108;&#097;&#064;&#112;&#097;&#110;&#120;&#097;&#099;&#111;&#110;&#116;&#101;&#110;&#116;&#097;&#046;&#111;&#114;&#103;
+
+Fase: Proves iniciades el novembre del 2019
+
+Vincle a la bifurcació: [https://github.com/eduponte/Aixada](https://github.com/eduponte/Aixada)
