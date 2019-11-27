@@ -1,6 +1,16 @@
 Para facilitar el intercambio de experiencias y hacer red, aquí una lista de las cooperativas que usan la herramienta. 
 
 
+
+Verdnou 
+www.verdnou.org
+Poblenou Barcelona
+Cambiado los menus. Si se hara un grupo para discutir mejoras quiero apuntarme.
+Contacto: patrick.kappert@gmail.com
+
+Cambios: menus, tema dinero
+en uso en forma perfecta desde febrero 2017. 
+
 **Olidecoop**   
 Zona: Girona Capital    
 Contacte: Manel Benito (manel_benito@yahoo.es)
