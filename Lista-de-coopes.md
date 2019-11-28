@@ -2,12 +2,12 @@ Para facilitar el intercambio de experiencias y hacer red, aquí una lista de la
 
 
 
-Verdnou 
-www.verdnou.org
-Poblenou Barcelona
-Cambiado los menus. Si se hara un grupo para discutir mejoras quiero apuntarme.
+**Verdnou**  
+www.verdnou.org  
+Zona: Poblenou Barcelona  
 Contacto: patrick.kappert@gmail.com
-
+ 
+Cambiado los menus. Si se hara un grupo para discutir mejoras quiero apuntarme.  
 Cambios: menus, tema dinero
 en uso en forma perfecta desde febrero 2017. 
 
@@ -20,7 +20,7 @@ Link al Fork: https://github.com/mbenito/Aixada
 Fase: En ús desde fa 4 mesos.  
 
 
-**Gira-sol de Sant Martí** 
+**Gira-sol de Sant Martí**  
 Zona: Barcelona capital    
 Contacte: Aitor Medrano (am@aitormedrano.com) e Ismael Bartolomé (ismael.bartolome@gmail.com)
 
@@ -46,8 +46,8 @@ Fase: En ús des de gener 2014.
 
 
 **La Cistella** i **Travalera**  
-Zona: Barcelona, Castelldefels 
-Contecte: (cistellasostenible@gmal.com) 
+Zona: Barcelona, Castelldefels  
+Contacte: (cistellasostenible@gmal.com) 
 Fase: En ús des de desembre 2014 (però basat en `master` de juliol 2015)
 
 * S'han desactivat les opcions de compra directa (per `config.php`)
