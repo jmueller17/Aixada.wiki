@@ -120,3 +120,9 @@ Contacte coope: &#104;&#111;&#108;&#097;&#064;&#112;&#097;&#110;&#120;&#097;&#09
 Fase: Proves iniciades el novembre del 2019
 
 Vincle a la bifurcació: [https://github.com/eduponte/Aixada](https://github.com/eduponte/Aixada)
+
+**La Vinagreta**  
+Zona: Vilanova i la Geltrú  
+Web: [lavinagreta.org](https://www.lavinagreta.org/)  
+Fase: En ús des d'agost de 2020  
+Contacte: info@lavinagreta.org  
