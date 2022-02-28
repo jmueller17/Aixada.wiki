@@ -21,7 +21,7 @@ Aixada is an Open Source platform that helps people to organize an alternative c
 
 ## System requirements (tested with)
 * mySQL 5.1.41 at least or MariaDB
-* Is required PHP5.3.2 at least, PHP7 or PHP8 (tested on PHP8.1)
+* PHP5.3.2 at least, PHP7 or PHP8 (tested on PHP8.1)
 * Chrome, Firefox, Safari, Opera
 
 ## Installation
