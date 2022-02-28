@@ -5,7 +5,7 @@ Para procedimiento de actualización ver [[Actualización]].
 ## Pasos previos (común)
 
 * Descarga todos los archivos de la rama `master` al directorio de tu servidor PHP donde vas a usar Aixada.  
-(se requiere PHP5 versión 5.3 como mínimo o PHP7)
+(se requiere PHP5 versión 5.3 como mínimo, PHP7 o PHP8)
 
 * Accede a tu cliente de MySQL y crea una base de datos `>create database myaixada;` o usa la que el host te ha proporcionado.
 
