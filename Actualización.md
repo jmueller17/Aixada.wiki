@@ -4,7 +4,7 @@
 
 * Descarga todos los archivos de la rama `master` al directorio donde tienes instalado Aixada.
 
-## Instalación automática (vía web)
+## Actualización automática (vía web)
 
 *NOTA: El podrecimiento detecta el estado actual de BD y solo actualiza lo que falta.*
 
