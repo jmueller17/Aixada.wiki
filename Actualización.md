@@ -13,7 +13,7 @@
 * Desde el navegador accede a la pagina `install.php` de tu directorio Aixada.  
    (al abrir puede aparecer un aviso en amarillo diciendo `symbolic link...copied`, tranquilo todo va bien!)
 
-* Pulsa el botón "Do install".  
+* Pulsa el botón "Do Update Aixada".  
    Espera el mensaje de finalización en verde.  
    (automáticamente se hace una copia de seguridad de la base de datos antes de empezar a actualizar)
 
