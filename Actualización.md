@@ -1,6 +1,6 @@
 # Actualización de la versión de Aixada
 
-* Consulta [CHANGELOG-es.md](https://github.com/jmueller17/Aixada/blob/master/CHANGELOG-es.md) para ver que novedades hay, y adapta la configuración de nuevos parámetros en `local_config/config.php` si fuera el caso.
+* Consulta [CHANGELOG-es.md](https://github.com/jmueller17/Aixada/blob/master/CHANGELOG-es.md) para ver qué novedades hay, y adapta la configuración a los posibles nuevos parámetros en `local_config/config.php` si fuera el caso.
 
 * Descarga todos los archivos de la rama `master` al directorio donde tienes instalado Aixada.
 
