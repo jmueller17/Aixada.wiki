@@ -11,7 +11,7 @@ Para procedimiento de actualización ver [[Actualización]].
 
 * Descarga todos los archivos de la rama `master` al directorio de tu servidor PHP donde vas a usar Aixada.  
 
-* Accede a tu cliente de MySQL/MariaDB y crea una base de datos `>create database myaixada;` o usa la que el host te ha proporcionado.
+* Accede a tu cliente de MySQL y crea una base de datos `>create database myaixada;` o usa la que el host te ha proporcionado.
 
 * A continuación, haz una copia de `local_config/config.sample.php`, cambia el nombre a `config.php`.  
 Abre el archivo `local_config/config.php` y actualiza los campos: `$db_name`, `$db_user`, `$db_password` con los parámetros de la base de datos donde quieres instalar Aixada.
