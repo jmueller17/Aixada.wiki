@@ -25,7 +25,7 @@ Abre el archivo `local_config/config.php` y actualiza los campos: `$db_name`, `$
 
 Ya puedes continuar la instalación...
 
-**ATENCIÓN**: Cuando termines la instalación se habrá creado un usuario por defecto `admin` con la contraseña `admin`. Deberías cambiar la contraseña de este usuario al acceder por primera vez. Esta opción se encuentra en el menú *Mi cuenta*->*Cambia la contraseña*.
+**ATENCIÓN**: Cuando termines la instalación se habrá creado un usuario por defecto `admin` con la contraseña `admin`. Por razones de seguridad deberías **cambiar la contraseña de `admin`**. Esta opción se encuentra en el menú *Mi cuenta*->*Cambia la contraseña*.
 
 ## Instalación automática (vía web)
 
