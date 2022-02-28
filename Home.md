@@ -28,7 +28,7 @@ Aixada is an Open Source platform that helps people to organize an alternative c
 
 Here are some installation instructions: 
  * [[en español (más detallado)|Instalación]]. 
- * [[in English (unchecked today)|Installation]].
+ * [[in English|Installation]].
 
 ## How to
 
