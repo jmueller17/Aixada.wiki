@@ -30,7 +30,7 @@ Diferències, canvis introduïts: S'han fet petites adaptacions del codi origina
 * Només hi ha un torn.
 Link al Fork: https://github.com/ismaelbartolome/Aixada/tree/master_costes  
 Fase: En ús des de setembre de 2013. 
-Actualització 2022: s'ha adaptat l'apliació a les noves versions de PHP (ara mateix versió 7.4 és la estable amb modificacions de codi, sobretot tema d'arrays).
+Actualització 2022: s'ha adaptat a les noves versions de PHP (ara mateix versió 7.4 és la estable amb modificacions de codi, sobretot tema d'Arrays).
 
 **Lo Fato**  
 Zona: Lleida Capital      
