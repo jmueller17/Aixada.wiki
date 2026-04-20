@@ -29,7 +29,7 @@ Diferències, canvis introduïts: S'han fet petites adaptacions del codi origina
 * S'han desactivat les opciones de compra directa.
 * Només hi ha un torn.
 Link al Fork antic: https://github.com/ismaelbartolome/Aixada/tree/master_costes
-Link a la versió actual: https://github.com/VictorJavaSpring/aixada-cooperativa_girasols.git
+Link a la versió actual: https://github.com/VictorJavaSpring/Aixada_Gira-sol
 Fase: En ús des de setembre de 2013. 
 2022-23: s'ha adaptat a nova versió PHP (ara mateix versió 7.4 és la estable).
 2025-26: s'ha eliminat FirePHP (complement per a Firefox, que a més funciona com a complement de Firebug) perqué començaba a donar problemes.
