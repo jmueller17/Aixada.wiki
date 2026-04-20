@@ -22,7 +22,7 @@ Fase: En ús desde fa 4 mesos.
 
 **Gira-sol de Sant Martí**  
 Zona: Barcelona capital - Barri Sant Martí de Provençals 
-Contacte: Victor Roig (vroigtenes@gmail.com)
+Contacte: Victor Roig (vroigtenes@gmail.com , https://www.linkedin.com/in/victorroig/ , https://github.com/VictorJavaSpring)
 
 Diferències, canvis introduïts: S'han fet petites adaptacions del codi original de l'Aixada per poder adaptar-lo a la nostra cooperativa:
 * Hem afegit la possibilitat de calcular el preu del transport per un proveïdor que ho te. És un preu fixe per lliurament que es distribueix entre les unitats familiars segons el numero de productes  que s'hagin demanat d'aquest proveïdor o el seu cost. 
@@ -31,7 +31,9 @@ Diferències, canvis introduïts: S'han fet petites adaptacions del codi origina
 Link al Fork antic: https://github.com/ismaelbartolome/Aixada/tree/master_costes
 Link a la versió actual: https://github.com/VictorJavaSpring/aixada-cooperativa_girasols.git
 Fase: En ús des de setembre de 2013. 
-Actualització 2022-23: s'ha adaptat a nova versió PHP (ara mateix versió 7.4 és la estable).
+2022-23: s'ha adaptat a nova versió PHP (ara mateix versió 7.4 és la estable).
+2025-26: s'ha eliminat FirePHP (complement per a Firefox, que a més funciona com a complement de Firebug) perqué començaba a donar problemes.
+Canvi a versió PHP 8.2 
 
 **Lo Fato**  
 Zona: Lleida Capital      
