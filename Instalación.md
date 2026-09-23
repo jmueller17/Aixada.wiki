@@ -57,8 +57,8 @@ Ya puedes continuar la instalación...
 
 * Desde allí accede a tu cliente de mySQL y haz:  
   `>alter database myaixada character set utf8 collate utf8_general_ci;`  
-  `>use myaixada;`
-  `>source aixada_manual_install.sql;`
+  `>use myaixada;`  
+  `>source aixada_manual_install.sql;`  
 
 ¡Ya está!
 
