@@ -51,15 +51,13 @@ Ya puedes continuar la instalación...
   `css/ui-themes/ui-lightness/jquery-ui-1.8.20.custom.css -> css/ui-themes/ui-lightness/jqueryui.css`  
   `css/ui-themes/smoothness/jquery-ui-1.8.20.custom.css -> css/ui-themes/smoothness/jqueryui.css` 
 
-### Instalación manual en el terminal MySQL
+### Instalación manual con el terminal mySQL
 
-* Abre una ventana de terminal y ve a la carpeta `sql`.
+* Abre una ventana de terminal del sistema y ve a la carpeta `sql`.
 
 * Desde allí accede a tu cliente de mySQL y haz:  
   `>alter database myaixada character set utf8 collate utf8_general_ci;`  
-  `>use myaixada;`  
-
-* Ejecuta el comando _source_ del archivo de instalación manual:  
+  `>use myaixada;`
   `>source aixada_manual_install.sql;`
 
 ¡Ya está!
