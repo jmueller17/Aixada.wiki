@@ -64,9 +64,7 @@ Ya puedes continuar la instalación...
 
 ### Instalación manual usando phpMyAdmin
 
-Si no tienes acceso a la ventana de terminal, otra opción es realizar la instalación manual desde una interfaz web con phpMyAdmin.
-
-* Accede a phpMyAdmin, selecciona la base de datos donde quieres instalar Aixada:  
+Accede a phpMyAdmin, selecciona la base de datos donde quieres instalar Aixada:  
   * En la pestaña *Opciones* cambia la opción *Cotejamiento* a `utf8_general_ci`
 
   * Importa los siguientes archivos:  
