@@ -37,11 +37,13 @@ Ya puedes continuar la instalación...
 
 ¡Ya está!
 
-## Si usas instalación manual ten en cuenta:
+## Instalación manual
+
+### Precaución previa
 
 * Carga todos los archivos al servidor con un cliente que admita sFTP para conservar los enlaces simbólicos.  
 
-* En caso de duda, abre el navegador de Internet y ve al directorio de Aixada, si la página `login.php` no se muestra correctamente has perdido los enlaces simbólicos. Para arreglarlos renombra los siguientes archivos:  
+* **Sin enlaces simbólicos**: Si la página `login.php` no se muestra correctamente has perdido los enlaces simbólicos. Abre la gestión de archivos de tu panel de control y renombra los siguientes archivos:  
   `js/jquery/jquery-1.7.1.min.js -> js/jquery/jquery.js`  
   `js/jqueryui/jquery-ui-1.8.20.custom.min.js -> js/jqueryui/jqueryui.js`  
   `css/ui-themes/redmond/jquery-ui-1.8.20.custom.css -> css/ui-themes/redmond/jqueryui.css`  
@@ -49,7 +51,7 @@ Ya puedes continuar la instalación...
   `css/ui-themes/ui-lightness/jquery-ui-1.8.20.custom.css -> css/ui-themes/ui-lightness/jqueryui.css`  
   `css/ui-themes/smoothness/jquery-ui-1.8.20.custom.css -> css/ui-themes/smoothness/jqueryui.css` 
 
-## Instalación manual en terminal.
+### Instalación manual en el terminal MySQL
 
 * Abre una ventana de terminal y ve a la carpeta `sql`.
 
@@ -62,7 +64,7 @@ Ya puedes continuar la instalación...
 
 ¡Ya está!
 
-## Instalación manual (usando phpMyAdmin)
+### Instalación manual usando phpMyAdmin
 
 Si no tienes acceso a la ventana de terminal, otra opción es realizar la instalación manual desde una interfaz web con phpMyAdmin.
 
@@ -74,6 +76,8 @@ Si no tienes acceso a la ventana de terminal, otra opción es realizar la instal
    `sql/setup/aixada_insert_defaults.sql`    
    `sql/setup/aixada_insert_default_user.sql`   
    `sql/setup/aixada_queries_all.sql`   
+
+¡Ya está!
 
 ***
 
