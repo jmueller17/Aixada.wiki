@@ -34,7 +34,7 @@
 
 ¡Ya está!
 
-## Si no existe la tabla `aixada_price`:  
+### Si no existe la tabla `aixada_price`:  
 
 * Mira el contenido de los archivos desde `sql/dbUpgradeTo2.5.0.sql` hasta `dbUpgradeTo2.6.2.sql` para determinar cuales de ellos deber ejecutar para poner hasta la version en 2.6.2. 
 
