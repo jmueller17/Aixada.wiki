@@ -4,9 +4,12 @@
 
 * Descarga todos los archivos de la rama `master` al directorio donde tienes instalado Aixada.
 
+**NOTA**: Aixada debe estar en la versión 2.6.2 o superior.  
+( en caso contrario empezar por [Versiones anteriores a febrero 2014](#versiones-anteriores-a-febrero-2014) )
+
 ## Actualización automática (vía web)
 
-*NOTA: El podrecimiento detecta el estado actual de BD y solo actualiza lo que falta.*
+El procecimiento detecta el estado actual de BD y solo actualiza lo que falta.
 
 * Identifícate en tu Aixada con un usuario con el rol de *Comisión Informática*
 
@@ -25,8 +28,7 @@
 
 * Ver apartado "[Si usas instalación manual ten en cuenta](https://github.com/jmueller17/Aixada/wiki/Instalaci%C3%B3n#si-usas-instalaci%C3%B3n-manual-ten-en-cuenta)" (de la instalación)
 
-* Abre phpMyAdmin y accede a la base de datos donde tienes instalado Aixada:  
-*NOTA: El podrecimiento `dbUpgradeTo2.8.sql` detecta el estado actual de BD y solo actualiza lo que falta.*
+* Abre phpMyAdmin y accede a la base de datos donde tienes instalado Aixada:
   1. Comprueba que exista la tabla '`aixada_price`', en caso afirmativo continua con el paso ii.
   2. Selecciona la base de datos donde está instalado Aixada e importa los siguientes archivos:  
    `dbUpgradeTo2.8.sql`   
@@ -34,13 +36,15 @@
 
 ¡Ya está!
 
-### Si no existe la tabla `aixada_price`:  
+## Versiones anteriores a febrero 2014
 
-* Mira el contenido de los archivos desde `sql/dbUpgradeTo2.5.0.sql` hasta `dbUpgradeTo2.6.2.sql` para determinar cuales de ellos deber ejecutar para poner hasta la version en 2.6.2. 
+Mira si existe la tabla: `aixada_price`, si no existe: ¡**no estás en una versión 2.6.2 o superior de Aixada**!
+
+* Mira el contenido de los archivos desde `sql/dbUpgradeTo2.5.0.sql` hasta `dbUpgradeTo2.6.2.sql` para determinar cuales de ellos debes ejecutar para poner Aixada a la version en 2.6.2.
 
 * Una vez hayas actualizado la base de datos hasta la versión a 2.6.2 ya puedes continuar con la actualización normal.
 
-***
+---
   
 ## Si estas haciendo una migración de host.
 
