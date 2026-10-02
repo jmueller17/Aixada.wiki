@@ -4,7 +4,7 @@ Para procedimiento de actualización ver [[Actualización]].
 
 ## Requisitos del sistema
 * MySQL 5.1.41 al menos o MariaDB
-* PHP5.3.2 al menos, PHP7 o PHP8 (probado en PHP8.1)
+* PHP 5.4 al menos, hasta PHP 8.5 (última versión probada)
 * Chrome, Firefox, Safari, Ópera
 
 ## Pasos previos (común)
