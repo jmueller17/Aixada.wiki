@@ -1,4 +1,8 @@
-Aixada is an Open Source platform that helps people to organize an alternative consumption cooperative. It is build for managing the ordering, buying, selling and handling of products between end-consumers and local producers. This software platform has been used first in the Aixada cooperative located in Barcelona where we self-administer over 700 products distributed over roughly 60 local, organic providers among 40 households. The platform combines a normal shopping cart application with a module for ordering products from your providers. Apart from self-administered buying and selling it also helps to manage cooperative members, keep track of product stock, money and consumption patterns.
+Aixada is an Open Source platform that helps people to organize an alternative consumption cooperative. It is build for managing the ordering, buying, selling and handling of products between end-consumers and local producers. 
+
+This software platform has been used first in the Aixada cooperative located in Barcelona where we self-administer over 700 products distributed over roughly 60 local, organic providers among 40 households. 
+
+The platform combines a normal shopping cart application with a module for ordering products from your providers. Apart from self-administered buying and selling it also helps to manage cooperative members, keep track of product stock, money and consumption patterns.
 
 
 ## Features
@@ -21,7 +25,7 @@ Aixada is an Open Source platform that helps people to organize an alternative c
 
 ## System requirements (tested with)
 * MySQL 5.1.41 at least or MariaDB
-* PHP5.3.2 at least, PHP7 or PHP8 (tested on PHP8.1)
+* PHP 5.4 at least to PHP 8.5 (latest tested version)
 * Chrome, Firefox, Safari, Opera
 
 ## Installation
